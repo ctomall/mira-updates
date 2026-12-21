@@ -1,13 +1,13 @@
 {
-  "version": "0.3.28",
-  "versionCode": 32,
+  "version": "0.3.29",
+  "versionCode": 33,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.28/mira-0.3.28.apk",
-  "size": 46145997,
-  "sha256": "df5f37b2e63af74bce6fd5f00a54a8d421f95c1b786227f8981e8a58939845bf",
-  "releaseNotes": "Mira 0.3.28：B4 媒体/语音/相机与贴纸工作室（view-once 发送与一次性查看器+保存保险箱、按住录音/上滑取消/锁定/暂停继续/真实波形、Camera2 拍照+裁剪旋转编辑+发送质量、贴纸工作室编辑/收藏/发送；离线转写暂不交付）。真机验收清单见 docs/acceptance-0.3.28.md。",
-  "publishedAt": "2026-12-21T11:59:02Z",
-  "versionName": "0.3.28",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.28/mira-0.3.28.apk",
-  "sizeBytes": 46145997
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.29/mira-0.3.29.apk",
+  "size": 46192237,
+  "sha256": "0c0c8bc11e03d9784829968cb08ab5e52d102591c4940f6b96f6aa052be5eb52",
+  "releaseNotes": "Mira 0.3.29：B5 状态与频道（隐藏静音联系人状态开关+过滤、状态回复/点赞/8 快捷反应、频道文本/投票发帖与仅自己帖子的编辑/删除）。真机验收清单见 docs/acceptance-0.3.29.md。",
+  "publishedAt": "2026-12-21T12:08:11Z",
+  "versionName": "0.3.29",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.29/mira-0.3.29.apk",
+  "sizeBytes": 46192237
 }
