@@ -1,13 +1,13 @@
 {
-  "version": "0.3.17",
-  "versionCode": 21,
+  "version": "0.3.18",
+  "versionCode": 22,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.17/mira-0.3.17.apk",
-  "size": 45168941,
-  "sha256": "898caa361af1fc89d89aa39080eaa5bfe37a19b7de28cb7ce7adf0e79098a506",
-  "releaseNotes": "Mira 0.3.17：W2 后端——富消息与轮询数据层：解析 10 个消息字段、8 个 Raw 事件（POLL_*/MEMBER_LABEL*/STICKER_ACTION/USERNAMES_UPDATE/VIEW_ONCE_*），封装 sendPoll/votePoll/sendContactMessage/sendLocationMessage/sendGifMessage（乐观插入/失败重试）；45 字段、38 类型化事件。",
-  "publishedAt": "2026-12-21T07:30:27Z",
-  "versionName": "0.3.17",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.17/mira-0.3.17.apk",
-  "sizeBytes": 45168941
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.18/mira-0.3.18.apk",
+  "size": 45274753,
+  "sha256": "565cc0560a2bfe2b78aca085397246899be8d5d38ab43e449fe489160b5b0c8e",
+  "releaseNotes": "Mira 0.3.18：W2 前端——富消息与轮询 UI：投票创建/投票/结果、联系人名片、位置、GIF、链接预览、引用类型、交互卡片（真实 header/buttons/list/cards/needsPhone）、成员标签、view-once 提示；232 单测、三语。",
+  "publishedAt": "2026-12-21T07:49:04Z",
+  "versionName": "0.3.18",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.18/mira-0.3.18.apk",
+  "sizeBytes": 45274753
 }
