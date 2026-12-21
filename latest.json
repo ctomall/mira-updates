@@ -1,13 +1,13 @@
 {
-  "version": "0.3.4",
-  "versionCode": 8,
+  "version": "0.3.5",
+  "versionCode": 9,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.4/mira-0.3.4.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.5/mira-0.3.5.apk",
   "size": 44430593,
-  "sha256": "cb8dcb3a05ea1c91106c9aaa4964301af806f09f2f9661a5aeaa37a21e769806",
-  "releaseNotes": "Mira 0.3.4：新增通话数据层（MiraCalls）——来电/去电/通话状态事件解析、多通话焦点与迟到事件修复、通话记录持久化；为通话 UI 打基础。含此前的媒体消息 UI 与状态/群组/资料数据层。",
-  "publishedAt": "2026-12-21T03:57:01Z",
-  "versionName": "0.3.4",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.4/mira-0.3.4.apk",
+  "sha256": "659115af7a5cbbcbe527d1066710c147bd07900bd4960540f1ba365ad003d815",
+  "releaseNotes": "Mira 0.3.5：状态 24 小时过期清理与 postStatus 乐观合并竞态修复（P6-1B，审查跟进）。",
+  "publishedAt": "2026-12-21T04:06:20Z",
+  "versionName": "0.3.5",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.5/mira-0.3.5.apk",
   "sizeBytes": 44430593
 }
