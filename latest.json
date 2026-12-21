@@ -1,13 +1,13 @@
 {
-  "version": "0.3.16",
-  "versionCode": 20,
+  "version": "0.3.17",
+  "versionCode": 21,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.16/mira-0.3.16.apk",
-  "size": 45152561,
-  "sha256": "f0da3f4c9e6310e5bf23be2d9b9e846c3e4659eda08d634a4f7a4c9be9bd58a9",
-  "releaseNotes": "Mira 0.3.16：W1 前端——消息操作菜单（12 反应/回复/编辑/置顶/撤回）、会话管理（置顶/静音/归档/删除）、typing/在线状态、宽屏删除选中会话清理（保留新会话 JID）；三语 505 key、202 单测。",
-  "publishedAt": "2026-12-21T07:20:20Z",
-  "versionName": "0.3.16",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.16/mira-0.3.16.apk",
-  "sizeBytes": 45152561
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.17/mira-0.3.17.apk",
+  "size": 45168941,
+  "sha256": "898caa361af1fc89d89aa39080eaa5bfe37a19b7de28cb7ce7adf0e79098a506",
+  "releaseNotes": "Mira 0.3.17：W2 后端——富消息与轮询数据层：解析 10 个消息字段、8 个 Raw 事件（POLL_*/MEMBER_LABEL*/STICKER_ACTION/USERNAMES_UPDATE/VIEW_ONCE_*），封装 sendPoll/votePoll/sendContactMessage/sendLocationMessage/sendGifMessage（乐观插入/失败重试）；45 字段、38 类型化事件。",
+  "publishedAt": "2026-12-21T07:30:27Z",
+  "versionName": "0.3.17",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.17/mira-0.3.17.apk",
+  "sizeBytes": 45168941
 }
