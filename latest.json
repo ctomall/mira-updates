@@ -1,13 +1,13 @@
 {
-  "version": "0.3.31",
-  "versionCode": 35,
+  "version": "0.3.32",
+  "versionCode": 36,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.31/mira-0.3.31.apk",
-  "size": 46428671,
-  "sha256": "0a91d69fb464fd362a969181fb4280da2cd5795f90440aa79ee6e47f356653d7",
-  "releaseNotes": "Mira 0.3.31：B7 隐私保留/stealth/弱网（网络切换自动重连协调与状态、Ghost Mode 持久化与说明、全局+每会话隐藏 typing/已读/播放回执与语音播放回执、保留已删除消息/编辑历史/状态副本设置与历史页）。真机验收清单见 docs/acceptance-0.3.31.md。",
-  "publishedAt": "2026-12-21T12:48:19Z",
-  "versionName": "0.3.31",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.31/mira-0.3.31.apk",
-  "sizeBytes": 46428671
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.32/mira-0.3.32.apk",
+  "size": 46455927,
+  "sha256": "fad4425c2001a39acbdc875da567b22ee766d1315f147806b2e51ffb76c449da",
+  "releaseNotes": "Mira 0.3.32：W7-A 本地收口（通话日志显示真实时长+不完整说明、自己发出的状态背景本地保存与回看、频道最新 40 条/重试提示、二维码分享临时文件过期清理、归档清空确认含锁定会话说明、重连失败/跳过非阻塞提示、隐私/备份/通知/归档/隐藏静音/定时消息边界文案）。真机验收清单见 docs/acceptance-0.3.32.md。",
+  "publishedAt": "2026-12-21T14:03:47Z",
+  "versionName": "0.3.32",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.32/mira-0.3.32.apk",
+  "sizeBytes": 46455927
 }
