@@ -1,0 +1,13 @@
+{
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.2.0/mira-0.2.0.apk",
+  "sha256": "0a4d1e7f7ce55ab76ee1668f45a0c8b03872deb86388dd9faacd45aa5928be8b",
+  "sizeBytes": 43873413,
+  "publishedAt": "2026-12-21T01:35:04Z",
+  "releaseNotes": "Mira 0.2.0（目标 iOS WhatsApp 26.46，仅图标 5 Tab：Updates/Calls/Contacts/Chats/You）：响应式布局（手机单栏、平板/横屏双栏）；导航切换动效 demo；:bridge/:rustbridge 模块；GitHub 在线一键升级（启动读取 latest.json，下载并校验大小/SHA-256/包名/版本/签名后调起系统安装）。首次安装请手动安装本包。",
+  "version": "0.2.0",
+  "packageName": "app.mira.chat",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.2.0/mira-0.2.0.apk",
+  "size": 43873413
+}
