@@ -1,13 +1,13 @@
 {
-  "version": "0.3.24",
-  "versionCode": 28,
+  "version": "0.3.25",
+  "versionCode": 29,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.24/mira-0.3.24.apk",
-  "size": 45473693,
-  "sha256": "1c98f5edffa0d1e9537c8808a04f6f9ec85da42dad728c3d29cf67c6958eb6b6",
-  "releaseNotes": "Mira 0.3.24：W5 平台与质量闸门——Compose 仪器化 smoke 测试（W5SmokeTest 4 例，可编译；需设备执行）、64 位 ABI 闸门（仅 arm64-v8a/x86_64，32 位不支持）、真机验证清单 docs/acceptance-0.3.23.md；282 单测。",
-  "publishedAt": "2026-12-21T09:07:24Z",
-  "versionName": "0.3.24",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.24/mira-0.3.24.apk",
-  "sizeBytes": 45473693
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.25/mira-0.3.25.apk",
+  "size": 45688869,
+  "sha256": "f7f1a464d95169232fd54fca98beedfa73f691f48fad0fb449356f1826d5c7d6",
+  "releaseNotes": "Mira 0.3.25：B1 本地隐私与安全（应用锁/秘密码、聊天锁、媒体保险箱）——App Lock 门禁与设置、聊天锁入口与打开拦截、媒体保险箱多选导入/清空/保存；三语文案与单测。真机验收清单见 docs/acceptance-0.3.25.md。",
+  "publishedAt": "2026-12-21T10:42:09Z",
+  "versionName": "0.3.25",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.25/mira-0.3.25.apk",
+  "sizeBytes": 45688869
 }
