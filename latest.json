@@ -1,13 +1,13 @@
 {
-  "version": "0.3.1",
-  "versionCode": 5,
+  "version": "0.3.2",
+  "versionCode": 6,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.1/mira-0.3.1.apk",
-  "size": 44299397,
-  "sha256": "be2dd62e19ca81e0e0bb7c41b32e3c7f43ec639f4f4f51b08a196e26c842336c",
-  "releaseNotes": "Mira 0.3.1：You/设置页新增“Check for Updates”在线一键升级入口（显示当前版本，点击检查更新；发现新版弹出版本说明、下载进度，校验大小/SHA-256/包名/版本/签名后调起系统安装器）；启动时仍自动静默检查更新；修复 About 版本显示。包含 P4-1 媒体数据层（本地文件缺失校验、下载超时兜底）。",
-  "publishedAt": "2026-12-21T03:25:18Z",
-  "versionName": "0.3.1",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.1/mira-0.3.1.apk",
-  "sizeBytes": 44299397
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.2/mira-0.3.2.apk",
+  "size": 44397825,
+  "sha256": "9fb186ad658a69e75e0e6dc099dc7639a314725c0ad609dc1c347204305f551c",
+  "releaseNotes": "Mira 0.3.2：新增媒体消息 UI——图片/文件/语音消息发送、MediaRecorder 录音语音、下载状态/重试、图片全屏缩放、视频播放、FileProvider 打开已下载文件；包含状态/频道/社群、群组/资料/隐私/屏蔽数据层（UI 与多语言在后续版本接入）。保留 GitHub 在线升级。",
+  "publishedAt": "2026-12-21T03:51:22Z",
+  "versionName": "0.3.2",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.2/mira-0.3.2.apk",
+  "sizeBytes": 44397825
 }
