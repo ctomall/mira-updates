@@ -1,13 +1,13 @@
 {
-  "version": "0.3.22",
-  "versionCode": 26,
+  "version": "0.3.23",
+  "versionCode": 27,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.22/mira-0.3.22.apk",
-  "size": 45442145,
-  "sha256": "1e1bcb70622b362bcb1610fab174e67a08ef80604c97d43bd002d31a31eec531",
-  "releaseNotes": "Mira 0.3.22：W4B 加固——畸形 BRIDGE_LOG 回退路径也脱敏截断（诊断日志不泄露原文）、submitSessionCall 超时取消并隔离执行器避免挂起任务阻塞后续命令；新增测试。",
-  "publishedAt": "2026-12-21T08:53:25Z",
-  "versionName": "0.3.22",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.22/mira-0.3.22.apk",
-  "sizeBytes": 45442145
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk",
+  "size": 45506633,
+  "sha256": "314bc84ae7469844016d94bf9c6ed385664d6b3d05a4296def062e2ed3dbe25c",
+  "releaseNotes": "Mira 0.3.23：W4 前端——诊断/companion UI：engine/companion/ownJid 展示、ghost presence（诊断/内存态）、脱敏诊断日志筛选/清空、网络切换重连/重置会话/关闭客户端/登出清理确认入口；三语 720 key、282 单测。",
+  "publishedAt": "2026-12-21T08:55:35Z",
+  "versionName": "0.3.23",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk",
+  "sizeBytes": 45506633
 }
