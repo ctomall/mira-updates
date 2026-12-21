@@ -1,13 +1,13 @@
 {
-  "version": "0.3.13",
-  "versionCode": 17,
+  "version": "0.3.14",
+  "versionCode": 18,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.13/mira-0.3.13.apk",
-  "size": 44954933,
-  "sha256": "8e0d29ba16d4ba2d1aa3c73c6df41b60f5491c8bef074d481289b78a8f029733",
-  "releaseNotes": "Mira 0.3.13：通话 UI 完成——真实通话记录/来电去电/通话中界面 + 完整音视频媒体链路（AudioRecord/AudioTrack、Camera2+MediaCodec 本地预览/远端画面、通话前台服务、音频路由、视频升级、requestPeerKeyframe、权限顺序与 fake 引擎编排测试）。",
-  "publishedAt": "2026-12-21T05:46:46Z",
-  "versionName": "0.3.13",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.13/mira-0.3.13.apk",
-  "sizeBytes": 44954933
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.14/mira-0.3.14.apk",
+  "size": 45050809,
+  "sha256": "345fda0721adca838a3b53810f32f458abea8e4cb3aefe179905405d2483af85",
+  "releaseNotes": "Mira 0.3.14：视觉/交互 1:1 校准与动效完成（/ui-motion M-01~M-07：Tab 切换、列表按压/推入视差、消息气泡、底部操作表（含打开/关闭动画）、设置开关、加载/错误/重试、状态/媒体查看器），MiraMotion token、减弱动效、逐屏 iOS 26.46 校准与 I18N 464 key；修复 M-04 打开动画。",
+  "publishedAt": "2026-12-21T06:10:05Z",
+  "versionName": "0.3.14",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.14/mira-0.3.14.apk",
+  "sizeBytes": 45050809
 }
