@@ -1,13 +1,13 @@
 {
-  "version": "0.3.18",
-  "versionCode": 22,
+  "version": "0.3.19",
+  "versionCode": 23,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.18/mira-0.3.18.apk",
-  "size": 45274753,
-  "sha256": "565cc0560a2bfe2b78aca085397246899be8d5d38ab43e449fe489160b5b0c8e",
-  "releaseNotes": "Mira 0.3.18：W2 前端——富消息与轮询 UI：投票创建/投票/结果、联系人名片、位置、GIF、链接预览、引用类型、交互卡片（真实 header/buttons/list/cards/needsPhone）、成员标签、view-once 提示；232 单测、三语。",
-  "publishedAt": "2026-12-21T07:49:04Z",
-  "versionName": "0.3.18",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.18/mira-0.3.18.apk",
-  "sizeBytes": 45274753
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.19/mira-0.3.19.apk",
+  "size": 45307521,
+  "sha256": "964fa0af2f9a72d06cbe42a85e43be658043e9ce7c4907e97b61d1524102ee66",
+  "releaseNotes": "Mira 0.3.19：W3 后端——联系人/群组/设置/自动下载数据层：14 个 JNI（用户名查找、号码验证、联系人同步、别名解析、邀请解析/加入、群历史回填、群锁状态、默认消失消息计时器、自动下载策略/单聊策略/缓存元数据），含 fake 边界与测试。",
+  "publishedAt": "2026-12-21T07:59:04Z",
+  "versionName": "0.3.19",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.19/mira-0.3.19.apk",
+  "sizeBytes": 45307521
 }
