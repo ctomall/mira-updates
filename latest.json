@@ -1,13 +1,13 @@
 {
-  "version": "0.3.26",
-  "versionCode": 30,
+  "version": "0.3.27",
+  "versionCode": 31,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.26/mira-0.3.26.apk",
-  "size": 45824313,
-  "sha256": "4fc7ca0d6cc92f13ff09b63d3d9305c0771c0db8600b1089084829c46392c527",
-  "releaseNotes": "Mira 0.3.26：B2 外观/导航/列表/设置备份（主题含 AMOLED/强调色/气泡色/字体大小、聊天壁纸+每会话壁纸、主页布局预设、底栏编辑、Favorites/Locked 过滤、设置导出/导入/恢复默认）。真机验收清单见 docs/acceptance-0.3.26.md。",
-  "publishedAt": "2026-12-21T11:02:39Z",
-  "versionName": "0.3.26",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.26/mira-0.3.26.apk",
-  "sizeBytes": 45824313
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.27/mira-0.3.27.apk",
+  "size": 45985713,
+  "sha256": "78b420f67c257dfe5a294b4961346bcbaaf5ba23903d7bd0c7c701fd77103058",
+  "releaseNotes": "Mira 0.3.27：B3 消息可靠性/UX（系统通知+通知内回复/已读/静音+内容隐藏、置顶横幅与消息详情、自定义反应预设、标记已读到此处、多选转发+逐目标重试、离线出站队列 UI、每会话草稿含媒体元数据）。真机验收清单见 docs/acceptance-0.3.27.md。",
+  "publishedAt": "2026-12-21T11:31:56Z",
+  "versionName": "0.3.27",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.27/mira-0.3.27.apk",
+  "sizeBytes": 45985713
 }
