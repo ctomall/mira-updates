@@ -1,13 +1,13 @@
 {
-  "version": "0.3.35",
-  "versionCode": 39,
+  "version": "0.3.36",
+  "versionCode": 40,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.35/mira-0.3.35.apk",
-  "size": 46636427,
-  "sha256": "36ad7cb25b008a3f5b4a9e0be3cac3209592014d3f9065a983a097d2fd037f25",
-  "releaseNotes": "Mira 0.3.35：AI-1 内置 AI 辅助（You→AI Assistant 设置：启用开关、OpenAI/DeepSeek/自定义预设、baseUrl/模型/API Key 经 Android Keystore 加密、temperature、同意与隐私说明、测试连接；Mira AI 助手页：会话历史、发送/取消/失败重试、错误脱敏本地化、未配置引导、复制回复、AI 生成内容需核对提示；不内置密钥、不自动发送）。真机验收清单见 docs/acceptance-0.3.35.md。",
-  "publishedAt": "2026-12-21T16:08:18Z",
-  "versionName": "0.3.35",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.35/mira-0.3.35.apk",
-  "sizeBytes": 46636427
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.36/mira-0.3.36.apk",
+  "size": 46686419,
+  "sha256": "55da6832d1cd1944e7ad25004f2121689546d307687b7c2ed185e47e5bcd05aa",
+  "releaseNotes": "Mira 0.3.36：AI-2 聊天内 AI 工具（会话 AI 摘要、消息 AI 翻译原文/译文对照、AI 回复草稿含意图/语气、3 条快捷回复建议、AI 润色与解释；全部显式触发、可取消、失败重试、未同意先同意/未配置引导、不自动发送、AI 内容需核对；切会话/退出取消请求）。真机验收清单见 docs/acceptance-0.3.36.md。",
+  "publishedAt": "2026-12-21T16:26:55Z",
+  "versionName": "0.3.36",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.36/mira-0.3.36.apk",
+  "sizeBytes": 46686419
 }
