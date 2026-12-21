@@ -1,13 +1,13 @@
 {
-  "version": "0.3.23",
-  "versionCode": 27,
+  "version": "0.3.24",
+  "versionCode": 28,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk?v=f9629abe8f88",
-  "size": 45506633,
-  "sha256": "f9629abe8f8876e5a4302e0adfc927a493aa69aac5a2216b5e65202674cad9e1",
-  "releaseNotes": "Mira 0.3.23：W4 前端——诊断/companion UI：engine/companion/ownJid 展示、ghost presence（诊断/内存态）、脱敏诊断日志筛选/清空、网络切换重连/重置会话/关闭客户端/登出清理确认入口；三语 720 key、282 单测。",
-  "publishedAt": "2026-12-21T08:56:48Z",
-  "versionName": "0.3.23",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk?v=f9629abe8f88",
-  "sizeBytes": 45506633
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.24/mira-0.3.24.apk",
+  "size": 45473693,
+  "sha256": "1c98f5edffa0d1e9537c8808a04f6f9ec85da42dad728c3d29cf67c6958eb6b6",
+  "releaseNotes": "Mira 0.3.24：W5 平台与质量闸门——Compose 仪器化 smoke 测试（W5SmokeTest 4 例，可编译；需设备执行）、64 位 ABI 闸门（仅 arm64-v8a/x86_64，32 位不支持）、真机验证清单 docs/acceptance-0.3.23.md；282 单测。",
+  "publishedAt": "2026-12-21T09:07:24Z",
+  "versionName": "0.3.24",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.24/mira-0.3.24.apk",
+  "sizeBytes": 45473693
 }
