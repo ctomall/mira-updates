@@ -1,13 +1,13 @@
 {
-  "version": "0.3.9",
-  "versionCode": 13,
+  "version": "0.3.10",
+  "versionCode": 14,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.9/mira-0.3.9.apk",
-  "size": 44633277,
-  "sha256": "c3f7c668ad6f402e1e78e16358dd1895e74e09d9fbbadaa67f2e23c341536007",
-  "releaseNotes": "Mira 0.3.9：Contacts/New Chat 接入真实联系人与群组（真实 JID、头像、搜索），ChatPage 改用 olderState/errors、引用发送者显示联系人名、撤回消息隐藏引用与反应；多语言继续生效。",
-  "publishedAt": "2026-12-21T04:28:25Z",
-  "versionName": "0.3.9",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.9/mira-0.3.9.apk",
-  "sizeBytes": 44633277
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.10/mira-0.3.10.apk",
+  "size": 44730017,
+  "sha256": "3bfc07c7f14219d0a0615186b25ed71e6939f43e2d245c47f39d3c0d169590c7",
+  "releaseNotes": "Mira 0.3.10：You/设置资料卡接入真实个人资料（pushName/phone/about/头像与编辑）、隐私设置页、屏蔽列表、联系人资料页、群资料/成员页接入真实 API；多语言与在线升级保留。",
+  "publishedAt": "2026-12-21T04:38:45Z",
+  "versionName": "0.3.10",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.10/mira-0.3.10.apk",
+  "sizeBytes": 44730017
 }
