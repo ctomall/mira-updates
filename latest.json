@@ -1,13 +1,13 @@
 {
-  "version": "0.3.34",
-  "versionCode": 38,
+  "version": "0.3.35",
+  "versionCode": 39,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.34/mira-0.3.34.apk",
-  "size": 46499899,
-  "sha256": "284f475f8edebd7fa376761f6b75fbe63f745800fe94adc9828ac58f665993c0",
-  "releaseNotes": "Mira 0.3.34：W7-A3 本地收口（诊断日志有界脱敏持久化+导出/清空确认、壁纸图片私有化与未引用清理、状态媒体过期启动/前台周期清理、Updates 自己状态背景、重连提示本地化降噪、群通话来电通知实验标签）。真机验收清单见 docs/acceptance-0.3.34.md。",
-  "publishedAt": "2026-12-21T15:29:09Z",
-  "versionName": "0.3.34",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.34/mira-0.3.34.apk",
-  "sizeBytes": 46499899
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.35/mira-0.3.35.apk",
+  "size": 46636427,
+  "sha256": "36ad7cb25b008a3f5b4a9e0be3cac3209592014d3f9065a983a097d2fd037f25",
+  "releaseNotes": "Mira 0.3.35：AI-1 内置 AI 辅助（You→AI Assistant 设置：启用开关、OpenAI/DeepSeek/自定义预设、baseUrl/模型/API Key 经 Android Keystore 加密、temperature、同意与隐私说明、测试连接；Mira AI 助手页：会话历史、发送/取消/失败重试、错误脱敏本地化、未配置引导、复制回复、AI 生成内容需核对提示；不内置密钥、不自动发送）。真机验收清单见 docs/acceptance-0.3.35.md。",
+  "publishedAt": "2026-12-21T16:08:18Z",
+  "versionName": "0.3.35",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.35/mira-0.3.35.apk",
+  "sizeBytes": 46636427
 }
