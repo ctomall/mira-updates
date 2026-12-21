@@ -1,13 +1,13 @@
 {
-  "version": "0.3.11",
-  "versionCode": 15,
+  "version": "0.3.12",
+  "versionCode": 16,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.11/mira-0.3.11.apk",
-  "size": 44815625,
-  "sha256": "e538611c05b3a2ec120736f4778808cf77ac7754ab337c176ed2b9ab374b9f97",
-  "releaseNotes": "Mira 0.3.11：Updates 页接入真实状态/频道/社群——状态查看与发布（文本/图片/视频、已读回执、媒体下载）、频道列表/消息/静音、社群列表；进入/刷新执行状态过期清理与过滤；多语言与在线升级保留。",
-  "publishedAt": "2026-12-21T04:51:37Z",
-  "versionName": "0.3.11",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.11/mira-0.3.11.apk",
-  "sizeBytes": 44815625
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.12/mira-0.3.12.apk",
+  "size": 44900669,
+  "sha256": "b262ae96efcfe5f6b10cb0fcfef6e87a2f8ae50ada7e309678f7e626762fc3f7",
+  "releaseNotes": "Mira 0.3.12：Updates/社群细节补齐——频道消息媒体下载/查看（复用媒体气泡/查看器）、社群子群点击打开群聊/群信息、状态图片缩放手势、频道拉取加载态优化。",
+  "publishedAt": "2026-12-21T05:06:25Z",
+  "versionName": "0.3.12",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.12/mira-0.3.12.apk",
+  "sizeBytes": 44900669
 }
