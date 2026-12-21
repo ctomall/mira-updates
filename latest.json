@@ -1,13 +1,13 @@
 {
-  "version": "0.3.20",
-  "versionCode": 24,
+  "version": "0.3.21",
+  "versionCode": 25,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.20/mira-0.3.20.apk",
-  "size": 45425765,
-  "sha256": "2bf159324792b55180d6c21a3083192f726d27dd65eec535a1d509499036f41f",
-  "releaseNotes": "Mira 0.3.20：W3 前端——NewChat 用户名/号码校验/邀请解析与加入（群传邀请码、频道传 JID）、GroupInfo 群锁/历史回填/资料头像、联系人同步、自动下载设置/消失计时器/缓存、You 真实页面；三语 660 key、266 单测。",
-  "publishedAt": "2026-12-21T08:36:51Z",
-  "versionName": "0.3.20",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.20/mira-0.3.20.apk",
-  "sizeBytes": 45425765
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.21/mira-0.3.21.apk",
+  "size": 45442149,
+  "sha256": "4e96d01a5e2fcbef29c620e839f864f165aede48ecc8fd4d5760d8072686d1f2",
+  "releaseNotes": "Mira 0.3.21：W4 后端——会话健壮性/诊断/companion：6 个 JNI（setGhostPresence/shutdownClient/logoutSessionAtDir/resetSocket/reconnectAfterNetworkSwitch/getOwnJID）+ BRIDGE_LOG/ENGINE_READY 类型化解析（40/40 事件全部类型化）+ 诊断日志脱敏/200 条上限 + 网络切换/重连恢复测试。",
+  "publishedAt": "2026-12-21T08:46:06Z",
+  "versionName": "0.3.21",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.21/mira-0.3.21.apk",
+  "sizeBytes": 45442149
 }
