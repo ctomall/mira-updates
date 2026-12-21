@@ -1,13 +1,13 @@
 {
-  "version": "0.3.3",
-  "versionCode": 7,
+  "version": "0.3.4",
+  "versionCode": 8,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.3/mira-0.3.3.apk",
-  "size": 44397821,
-  "sha256": "9db795e51a6fa28f00cdb6fb3efa616b381a1df3a1d3fd0bccec26bbf6950ad6",
-  "releaseNotes": "Mira 0.3.3：修复 loadGroup 在群资料 participants 为空时清空群详情成员的问题——保留已有群成员与管理员标志（保守合并），成员数一致；基于 0.3.2（媒体消息 UI）的增量修复。",
-  "publishedAt": "2026-12-21T03:54:28Z",
-  "versionName": "0.3.3",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.3/mira-0.3.3.apk",
-  "sizeBytes": 44397821
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.4/mira-0.3.4.apk",
+  "size": 44430593,
+  "sha256": "cb8dcb3a05ea1c91106c9aaa4964301af806f09f2f9661a5aeaa37a21e769806",
+  "releaseNotes": "Mira 0.3.4：新增通话数据层（MiraCalls）——来电/去电/通话状态事件解析、多通话焦点与迟到事件修复、通话记录持久化；为通话 UI 打基础。含此前的媒体消息 UI 与状态/群组/资料数据层。",
+  "publishedAt": "2026-12-21T03:57:01Z",
+  "versionName": "0.3.4",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.4/mira-0.3.4.apk",
+  "sizeBytes": 44430593
 }
