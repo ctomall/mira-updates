@@ -1,13 +1,13 @@
 {
-  "version": "0.3.36",
-  "versionCode": 40,
+  "version": "0.3.37",
+  "versionCode": 41,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.36/mira-0.3.36.apk",
-  "size": 46686419,
-  "sha256": "55da6832d1cd1944e7ad25004f2121689546d307687b7c2ed185e47e5bcd05aa",
-  "releaseNotes": "Mira 0.3.36：AI-2 聊天内 AI 工具（会话 AI 摘要、消息 AI 翻译原文/译文对照、AI 回复草稿含意图/语气、3 条快捷回复建议、AI 润色与解释；全部显式触发、可取消、失败重试、未同意先同意/未配置引导、不自动发送、AI 内容需核对；切会话/退出取消请求）。真机验收清单见 docs/acceptance-0.3.36.md。",
-  "publishedAt": "2026-12-21T16:26:55Z",
-  "versionName": "0.3.36",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.36/mira-0.3.36.apk",
-  "sizeBytes": 46686419
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.37/mira-0.3.37.apk",
+  "size": 46724711,
+  "sha256": "a0e411d95597d81c0592db819b59ab2aa6ff319dfd02121fbf9de923fa4b2941",
+  "releaseNotes": "Mira 0.3.37：AI-3（AI 助手与聊天 AI 工具接入 SSE 流式逐步显示、取消保留部分内容与错误重试；AI 设置新增自定义指令（≤2000 字、优先级说明）；输入区用户触发 AI 建议回复 chips（最后一条收到消息、点击插入不自动发送、重新生成/隐藏/缓存）。真机验收清单见 docs/acceptance-0.3.37.md。",
+  "publishedAt": "2026-12-21T23:53:11Z",
+  "versionName": "0.3.37",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.37/mira-0.3.37.apk",
+  "sizeBytes": 46724711
 }
