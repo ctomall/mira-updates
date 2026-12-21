@@ -1,13 +1,13 @@
 {
-  "version": "0.3.8",
-  "versionCode": 12,
+  "version": "0.3.9",
+  "versionCode": 13,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.8/mira-0.3.8.apk",
-  "size": 44591321,
-  "sha256": "81f17fef721435467803e7e2aec1403f6bbd66b410d0f26df6129517f6ced3f1",
-  "releaseNotes": "Mira 0.3.8：新增多语言支持（English / 简体中文 / 繁體中文），You→Language 可选跟随系统/显式语言并持久化；全部界面、错误码、更新弹窗与 Toast 本地化；含 I18N Preview 与语言逻辑测试。",
-  "publishedAt": "2026-12-21T04:15:17Z",
-  "versionName": "0.3.8",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.8/mira-0.3.8.apk",
-  "sizeBytes": 44591321
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.9/mira-0.3.9.apk",
+  "size": 44633277,
+  "sha256": "c3f7c668ad6f402e1e78e16358dd1895e74e09d9fbbadaa67f2e23c341536007",
+  "releaseNotes": "Mira 0.3.9：Contacts/New Chat 接入真实联系人与群组（真实 JID、头像、搜索），ChatPage 改用 olderState/errors、引用发送者显示联系人名、撤回消息隐藏引用与反应；多语言继续生效。",
+  "publishedAt": "2026-12-21T04:28:25Z",
+  "versionName": "0.3.9",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.9/mira-0.3.9.apk",
+  "sizeBytes": 44633277
 }
