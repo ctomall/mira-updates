@@ -1,13 +1,13 @@
 {
-  "version": "0.3.2",
-  "versionCode": 6,
+  "version": "0.3.3",
+  "versionCode": 7,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.2/mira-0.3.2.apk",
-  "size": 44397825,
-  "sha256": "9fb186ad658a69e75e0e6dc099dc7639a314725c0ad609dc1c347204305f551c",
-  "releaseNotes": "Mira 0.3.2：新增媒体消息 UI——图片/文件/语音消息发送、MediaRecorder 录音语音、下载状态/重试、图片全屏缩放、视频播放、FileProvider 打开已下载文件；包含状态/频道/社群、群组/资料/隐私/屏蔽数据层（UI 与多语言在后续版本接入）。保留 GitHub 在线升级。",
-  "publishedAt": "2026-12-21T03:51:22Z",
-  "versionName": "0.3.2",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.2/mira-0.3.2.apk",
-  "sizeBytes": 44397825
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.3/mira-0.3.3.apk",
+  "size": 44397821,
+  "sha256": "9db795e51a6fa28f00cdb6fb3efa616b381a1df3a1d3fd0bccec26bbf6950ad6",
+  "releaseNotes": "Mira 0.3.3：修复 loadGroup 在群资料 participants 为空时清空群详情成员的问题——保留已有群成员与管理员标志（保守合并），成员数一致；基于 0.3.2（媒体消息 UI）的增量修复。",
+  "publishedAt": "2026-12-21T03:54:28Z",
+  "versionName": "0.3.3",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.3/mira-0.3.3.apk",
+  "sizeBytes": 44397821
 }
