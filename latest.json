@@ -1,13 +1,13 @@
 {
-  "version": "0.3.29",
-  "versionCode": 33,
+  "version": "0.3.30",
+  "versionCode": 34,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.29/mira-0.3.29.apk",
-  "size": 46192237,
-  "sha256": "0c0c8bc11e03d9784829968cb08ab5e52d102591c4940f6b96f6aa052be5eb52",
-  "releaseNotes": "Mira 0.3.29：B5 状态与频道（隐藏静音联系人状态开关+过滤、状态回复/点赞/8 快捷反应、频道文本/投票发帖与仅自己帖子的编辑/删除）。真机验收清单见 docs/acceptance-0.3.29.md。",
-  "publishedAt": "2026-12-21T12:08:11Z",
-  "versionName": "0.3.29",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.29/mira-0.3.29.apk",
-  "sizeBytes": 46192237
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.30/mira-0.3.30.apk",
+  "size": 46342399,
+  "sha256": "4536e4a15a96074debf50fe4f5360738e1ad54423f1b0430e08784665425b331",
+  "releaseNotes": "Mira 0.3.30：B6 群组/账号/通话体验（You→Accounts 多账号切换/添加/重命名/移除、通话可拖动小窗/最小化悬浮条/来电通知与接听路由、群聊 @提及与 @all、成员快速卡片与受限群输入禁用、联系人/群/频道二维码展示/分享/扫描）。真机验收清单见 docs/acceptance-0.3.30.md。",
+  "publishedAt": "2026-12-21T12:37:53Z",
+  "versionName": "0.3.30",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.30/mira-0.3.30.apk",
+  "sizeBytes": 46342399
 }
