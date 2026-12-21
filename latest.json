@@ -1,13 +1,13 @@
 {
-  "version": "0.2.1",
-  "versionCode": 3,
+  "version": "0.3.0",
+  "versionCode": 4,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.2.1/mira-0.2.1.apk",
-  "size": 44233857,
-  "sha256": "5ed167dc5791017ff9cdbf075d4592af5b435c55c004ac3f4ed622cf1e33a0a1",
-  "releaseNotes": "Mira 0.2.1：修复 OTA 清单契约（规范字段 + 旧字段兼容）、新增 UpdateEntry 手动检查入口、下载取消/重试/大小上限/轻提示/去重，keystore 与签名配置移至仓库外；与 0.2.0 使用同一签名证书。",
-  "publishedAt": "2026-12-21T02:26:36Z",
-  "versionName": "0.2.1",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.2.1/mira-0.2.1.apk",
-  "sizeBytes": 44233857
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.0/mira-0.3.0.apk",
+  "size": 44283013,
+  "sha256": "a40d891e22aaa315aafee46231e62fffb1b9161d471fa78fe80275d709cbafa1",
+  "releaseNotes": "Mira 0.3.0：接入真实 WhatsApp（配对/登录：二维码展示、配对码、连接状态与登出；真实聊天列表与会话；文本收发、回执/已读、引用/编辑/撤回/反应展示、加载更早消息；联系人/群组数据 API 与错误信号）。保留 iOS 26.46 风格、响应式布局与 GitHub 在线升级。联系人/新聊天入口暂为占位，下一版接入真实联系人 API。",
+  "publishedAt": "2026-12-21T03:19:56Z",
+  "versionName": "0.3.0",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.0/mira-0.3.0.apk",
+  "sizeBytes": 44283013
 }
