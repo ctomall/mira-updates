@@ -1,13 +1,13 @@
 {
-  "version": "0.3.7",
-  "versionCode": 11,
+  "version": "0.3.8",
+  "versionCode": 12,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.7/mira-0.3.7.apk",
-  "size": 44430589,
-  "sha256": "67cc551b359159ea428d6cc6142b0b12db531ae01cfb72f31d0eecbd389152a6",
-  "releaseNotes": "Mira 0.3.7：安全清理过期状态的本地媒体文件（仅删除不再被其他消息/状态引用的私有目录文件；P6-1C，审查跟进）。",
-  "publishedAt": "2026-12-21T04:14:26Z",
-  "versionName": "0.3.7",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.7/mira-0.3.7.apk",
-  "sizeBytes": 44430589
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.8/mira-0.3.8.apk",
+  "size": 44591321,
+  "sha256": "81f17fef721435467803e7e2aec1403f6bbd66b410d0f26df6129517f6ced3f1",
+  "releaseNotes": "Mira 0.3.8：新增多语言支持（English / 简体中文 / 繁體中文），You→Language 可选跟随系统/显式语言并持久化；全部界面、错误码、更新弹窗与 Toast 本地化；含 I18N Preview 与语言逻辑测试。",
+  "publishedAt": "2026-12-21T04:15:17Z",
+  "versionName": "0.3.8",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.8/mira-0.3.8.apk",
+  "sizeBytes": 44591321
 }
