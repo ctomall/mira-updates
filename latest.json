@@ -1,13 +1,13 @@
 {
-  "version": "0.3.33",
-  "versionCode": 37,
+  "version": "0.3.34",
+  "versionCode": 38,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.33/mira-0.3.33.apk",
-  "size": 46477503,
-  "sha256": "1ca5a25822ae39215a673fe0a6f693ec1d94ee16f7892316deb73683c5b472df",
-  "releaseNotes": "Mira 0.3.33：W7-A2（R-18 隐藏静音状态默认改为隐藏，对齐 Wupp 默认；R-02 群聊实验性有限群通话入口——明确标注实验/无成员列表/非完整群通话，确认后经现有通话链路以 isGroup=true 发起，来电/通话界面标注实验；1:1 通话不回归）。真机验收清单见 docs/acceptance-0.3.33.md。",
-  "publishedAt": "2026-12-21T14:56:54Z",
-  "versionName": "0.3.33",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.33/mira-0.3.33.apk",
-  "sizeBytes": 46477503
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.34/mira-0.3.34.apk",
+  "size": 46499899,
+  "sha256": "284f475f8edebd7fa376761f6b75fbe63f745800fe94adc9828ac58f665993c0",
+  "releaseNotes": "Mira 0.3.34：W7-A3 本地收口（诊断日志有界脱敏持久化+导出/清空确认、壁纸图片私有化与未引用清理、状态媒体过期启动/前台周期清理、Updates 自己状态背景、重连提示本地化降噪、群通话来电通知实验标签）。真机验收清单见 docs/acceptance-0.3.34.md。",
+  "publishedAt": "2026-12-21T15:29:09Z",
+  "versionName": "0.3.34",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.34/mira-0.3.34.apk",
+  "sizeBytes": 46499899
 }
