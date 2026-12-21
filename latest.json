@@ -1,13 +1,13 @@
 {
-  "version": "0.3.12",
-  "versionCode": 16,
+  "version": "0.3.13",
+  "versionCode": 17,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.12/mira-0.3.12.apk",
-  "size": 44900669,
-  "sha256": "b262ae96efcfe5f6b10cb0fcfef6e87a2f8ae50ada7e309678f7e626762fc3f7",
-  "releaseNotes": "Mira 0.3.12：Updates/社群细节补齐——频道消息媒体下载/查看（复用媒体气泡/查看器）、社群子群点击打开群聊/群信息、状态图片缩放手势、频道拉取加载态优化。",
-  "publishedAt": "2026-12-21T05:06:25Z",
-  "versionName": "0.3.12",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.12/mira-0.3.12.apk",
-  "sizeBytes": 44900669
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.13/mira-0.3.13.apk",
+  "size": 44954933,
+  "sha256": "8e0d29ba16d4ba2d1aa3c73c6df41b60f5491c8bef074d481289b78a8f029733",
+  "releaseNotes": "Mira 0.3.13：通话 UI 完成——真实通话记录/来电去电/通话中界面 + 完整音视频媒体链路（AudioRecord/AudioTrack、Camera2+MediaCodec 本地预览/远端画面、通话前台服务、音频路由、视频升级、requestPeerKeyframe、权限顺序与 fake 引擎编排测试）。",
+  "publishedAt": "2026-12-21T05:46:46Z",
+  "versionName": "0.3.13",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.13/mira-0.3.13.apk",
+  "sizeBytes": 44954933
 }
