@@ -1,13 +1,13 @@
 {
-  "version": "0.3.14",
-  "versionCode": 18,
+  "version": "0.3.15",
+  "versionCode": 19,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.14/mira-0.3.14.apk",
-  "size": 45050809,
-  "sha256": "345fda0721adca838a3b53810f32f458abea8e4cb3aefe179905405d2483af85",
-  "releaseNotes": "Mira 0.3.14：视觉/交互 1:1 校准与动效完成（/ui-motion M-01~M-07：Tab 切换、列表按压/推入视差、消息气泡、底部操作表（含打开/关闭动画）、设置开关、加载/错误/重试、状态/媒体查看器），MiraMotion token、减弱动效、逐屏 iOS 26.46 校准与 I18N 464 key；修复 M-04 打开动画。",
-  "publishedAt": "2026-12-21T06:10:05Z",
-  "versionName": "0.3.14",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.14/mira-0.3.14.apk",
-  "sizeBytes": 45050809
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.15/mira-0.3.15.apk",
+  "size": 45050813,
+  "sha256": "7f74f4c269bb33eeb6f876ece9bf28b88912e60961e0f185dd7ddcb619bebd85",
+  "releaseNotes": "Mira 0.3.15：Wupp 协议桥数据层 W1——会话/消息操作闭环（编辑/撤回/回应/置顶消息、置顶/静音/归档/删除会话、联系人 presence 订阅、typing/presence 就绪），含 fake 桥 192 单测；下一版接入前端 UI。",
+  "publishedAt": "2026-12-21T06:57:10Z",
+  "versionName": "0.3.15",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.15/mira-0.3.15.apk",
+  "sizeBytes": 45050813
 }
