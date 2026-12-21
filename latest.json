@@ -1,13 +1,13 @@
 {
-  "version": "0.3.21",
-  "versionCode": 25,
+  "version": "0.3.22",
+  "versionCode": 26,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.21/mira-0.3.21.apk",
-  "size": 45442149,
-  "sha256": "4e96d01a5e2fcbef29c620e839f864f165aede48ecc8fd4d5760d8072686d1f2",
-  "releaseNotes": "Mira 0.3.21：W4 后端——会话健壮性/诊断/companion：6 个 JNI（setGhostPresence/shutdownClient/logoutSessionAtDir/resetSocket/reconnectAfterNetworkSwitch/getOwnJID）+ BRIDGE_LOG/ENGINE_READY 类型化解析（40/40 事件全部类型化）+ 诊断日志脱敏/200 条上限 + 网络切换/重连恢复测试。",
-  "publishedAt": "2026-12-21T08:46:06Z",
-  "versionName": "0.3.21",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.21/mira-0.3.21.apk",
-  "sizeBytes": 45442149
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.22/mira-0.3.22.apk",
+  "size": 45442145,
+  "sha256": "1e1bcb70622b362bcb1610fab174e67a08ef80604c97d43bd002d31a31eec531",
+  "releaseNotes": "Mira 0.3.22：W4B 加固——畸形 BRIDGE_LOG 回退路径也脱敏截断（诊断日志不泄露原文）、submitSessionCall 超时取消并隔离执行器避免挂起任务阻塞后续命令；新增测试。",
+  "publishedAt": "2026-12-21T08:53:25Z",
+  "versionName": "0.3.22",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.22/mira-0.3.22.apk",
+  "sizeBytes": 45442145
 }
