@@ -1,13 +1,13 @@
 {
-  "version": "0.3.6",
-  "versionCode": 10,
+  "version": "0.3.7",
+  "versionCode": 11,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.6/mira-0.3.6.apk",
-  "size": 44430593,
-  "sha256": "d0b0d73dc54164fe701ce05ea3df31e604fb93f79cfe2dd9c91544d553b7256d",
-  "releaseNotes": "Mira 0.3.6：修复同 callId 的去电状态回退与未知 callId 方向问题（P7-1C，通话数据层跟进）。",
-  "publishedAt": "2026-12-21T04:07:23Z",
-  "versionName": "0.3.6",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.6/mira-0.3.6.apk",
-  "sizeBytes": 44430593
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.7/mira-0.3.7.apk",
+  "size": 44430589,
+  "sha256": "67cc551b359159ea428d6cc6142b0b12db531ae01cfb72f31d0eecbd389152a6",
+  "releaseNotes": "Mira 0.3.7：安全清理过期状态的本地媒体文件（仅删除不再被其他消息/状态引用的私有目录文件；P6-1C，审查跟进）。",
+  "publishedAt": "2026-12-21T04:14:26Z",
+  "versionName": "0.3.7",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.7/mira-0.3.7.apk",
+  "sizeBytes": 44430589
 }
