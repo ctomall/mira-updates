@@ -1,13 +1,13 @@
 {
-  "version": "0.3.0",
-  "versionCode": 4,
+  "version": "0.3.1",
+  "versionCode": 5,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.0/mira-0.3.0.apk",
-  "size": 44283013,
-  "sha256": "a40d891e22aaa315aafee46231e62fffb1b9161d471fa78fe80275d709cbafa1",
-  "releaseNotes": "Mira 0.3.0：接入真实 WhatsApp（配对/登录：二维码展示、配对码、连接状态与登出；真实聊天列表与会话；文本收发、回执/已读、引用/编辑/撤回/反应展示、加载更早消息；联系人/群组数据 API 与错误信号）。保留 iOS 26.46 风格、响应式布局与 GitHub 在线升级。联系人/新聊天入口暂为占位，下一版接入真实联系人 API。",
-  "publishedAt": "2026-12-21T03:19:56Z",
-  "versionName": "0.3.0",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.0/mira-0.3.0.apk",
-  "sizeBytes": 44283013
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.1/mira-0.3.1.apk",
+  "size": 44299397,
+  "sha256": "be2dd62e19ca81e0e0bb7c41b32e3c7f43ec639f4f4f51b08a196e26c842336c",
+  "releaseNotes": "Mira 0.3.1：You/设置页新增“Check for Updates”在线一键升级入口（显示当前版本，点击检查更新；发现新版弹出版本说明、下载进度，校验大小/SHA-256/包名/版本/签名后调起系统安装器）；启动时仍自动静默检查更新；修复 About 版本显示。包含 P4-1 媒体数据层（本地文件缺失校验、下载超时兜底）。",
+  "publishedAt": "2026-12-21T03:25:18Z",
+  "versionName": "0.3.1",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.1/mira-0.3.1.apk",
+  "sizeBytes": 44299397
 }
