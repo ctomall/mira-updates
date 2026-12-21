@@ -2,12 +2,12 @@
   "version": "0.3.23",
   "versionCode": 27,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk?v=f9629abe8f88",
   "size": 45506633,
   "sha256": "f9629abe8f8876e5a4302e0adfc927a493aa69aac5a2216b5e65202674cad9e1",
   "releaseNotes": "Mira 0.3.23：W4 前端——诊断/companion UI：engine/companion/ownJid 展示、ghost presence（诊断/内存态）、脱敏诊断日志筛选/清空、网络切换重连/重置会话/关闭客户端/登出清理确认入口；三语 720 key、282 单测。",
   "publishedAt": "2026-12-21T08:56:48Z",
   "versionName": "0.3.23",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.23/mira-0.3.23.apk?v=f9629abe8f88",
   "sizeBytes": 45506633
 }
