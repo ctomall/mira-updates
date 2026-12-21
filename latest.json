@@ -1,13 +1,13 @@
 {
-  "version": "0.3.15",
-  "versionCode": 19,
+  "version": "0.3.16",
+  "versionCode": 20,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.15/mira-0.3.15.apk",
-  "size": 45050813,
-  "sha256": "7f74f4c269bb33eeb6f876ece9bf28b88912e60961e0f185dd7ddcb619bebd85",
-  "releaseNotes": "Mira 0.3.15：Wupp 协议桥数据层 W1——会话/消息操作闭环（编辑/撤回/回应/置顶消息、置顶/静音/归档/删除会话、联系人 presence 订阅、typing/presence 就绪），含 fake 桥 192 单测；下一版接入前端 UI。",
-  "publishedAt": "2026-12-21T06:57:10Z",
-  "versionName": "0.3.15",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.15/mira-0.3.15.apk",
-  "sizeBytes": 45050813
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.16/mira-0.3.16.apk",
+  "size": 45152561,
+  "sha256": "f0da3f4c9e6310e5bf23be2d9b9e846c3e4659eda08d634a4f7a4c9be9bd58a9",
+  "releaseNotes": "Mira 0.3.16：W1 前端——消息操作菜单（12 反应/回复/编辑/置顶/撤回）、会话管理（置顶/静音/归档/删除）、typing/在线状态、宽屏删除选中会话清理（保留新会话 JID）；三语 505 key、202 单测。",
+  "publishedAt": "2026-12-21T07:20:20Z",
+  "versionName": "0.3.16",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.16/mira-0.3.16.apk",
+  "sizeBytes": 45152561
 }
