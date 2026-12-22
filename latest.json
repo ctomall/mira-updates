@@ -1,13 +1,13 @@
 {
-  "version": "0.3.43",
-  "versionCode": 47,
+  "version": "0.3.44",
+  "versionCode": 48,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.43/mira-0.3.43.apk",
-  "size": 47071911,
-  "sha256": "433999e236cb17e68a5ae289c139e3426d35732f07c2355714c3343dd9de6df0",
-  "releaseNotes": "Mira 0.3.43：W8-A2b 体验——W8-13 语音消息靠近耳朵自动切换听筒（通话中不抢占、失败回退扬声器、停止/暂停恢复）；W8-14 贴纸面板批量导入 .webp（SAF 目录、保留真实文件名、逐项成功/失败/跳过原因、上限与格式校验）；W8-17 状态发布相机（复用 B4 Camera2、权限拒绝真实提示、不自动发布）；W8-19 锁定时显示名称/消息的显式开关（默认关、仅影响应用锁、ChatLock 与全局隐藏优先、隐私警告）；另含空 wa.me 链接不再误报已有草稿的修复；770 单测；不改桥、不新增依赖。",
-  "publishedAt": "2026-12-22T04:30:07Z",
-  "versionName": "0.3.43",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.43/mira-0.3.43.apk",
-  "sizeBytes": 47071911
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.44/mira-0.3.44.apk",
+  "size": 47116231,
+  "sha256": "aa7dcca5972eb60d8a458294db3469b9fdebd9bd57e2935f466117020b035382",
+  "releaseNotes": "Mira 0.3.44（W8-A2c）：自动归档 HD 联系人头像到 Media Vault（默认关闭、All/Selected/Excluded、账号隔离）；来电响铃音量键静音与通知“静音”动作（静音不拒接）；来电按前台/其他应用/锁屏/FullScreen 权限分流，其他应用时仅横幅不抢占。含 0.3.43 后 9a92f25 修复。",
+  "publishedAt": "2026-12-22T05:12:01Z",
+  "versionName": "0.3.44",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.44/mira-0.3.44.apk",
+  "sizeBytes": 47116231
 }
