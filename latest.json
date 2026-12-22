@@ -1,13 +1,13 @@
 {
-  "version": "0.3.45",
-  "versionCode": 49,
+  "version": "0.3.46",
+  "versionCode": 50,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.45/mira-0.3.45.apk",
-  "size": 47118899,
-  "sha256": "3facb35a6e5afbc60f1857b8ebe75ea6ed1aed60a55cdffe86ce264347731e18",
-  "releaseNotes": "Mira 0.3.45（W8-A3）：外观设置新增高刷新率开关（默认关闭，同分辨率最高刷新率，关闭/失败恢复系统默认）；聊天列表新增“已删除”“已编辑”筛选（本地 revoked/edited 派生，排除归档）。含 0.3.44 后审查残余修复（头像归档次缓存键含路径、归档失败提示）。",
-  "publishedAt": "2026-12-22T05:37:59Z",
-  "versionName": "0.3.45",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.45/mira-0.3.45.apk",
-  "sizeBytes": 47118899
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.46/mira-0.3.46.apk",
+  "size": 152283373,
+  "sha256": "b2f67328587040a7cf8f2cdcde6fb0643ae4b6fe355f03fda65e84587411bd22",
+  "releaseNotes": "W9 增量版本 0.3.46：F-44 状态查看者（真实桥查询/分页/UI）、G-01 群管理写入与 UI、G-03 频道分页与 UI、G-04 通话记录拉取/分页（UI 待后续）、G-10 群通话成员/管理桥（UI 待后续）、D-30 相册批量发送与 UI、C-26 上传进度/取消、D-33 离线语音转写（Vosk en/zh 模型，APK 约 146MB）、R-26 本机提示音、R-27 PCM 混音实验、GALLERY 相册可见性/导出、FCM 客户端契约（无 Firebase/SDK/服务端配置，端到端不可用）。已验收 12 个主任务；G-02/R-12 等其余 W9 任务未包含，将在后续版本发布；真机/服务端验证未执行。",
+  "publishedAt": "2026-12-22T09:45:36Z",
+  "versionName": "0.3.46",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.46/mira-0.3.46.apk",
+  "sizeBytes": 152283373
 }
