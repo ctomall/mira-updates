@@ -1,13 +1,13 @@
 {
-  "version": "0.3.44",
-  "versionCode": 48,
+  "version": "0.3.45",
+  "versionCode": 49,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.44/mira-0.3.44.apk",
-  "size": 47116231,
-  "sha256": "aa7dcca5972eb60d8a458294db3469b9fdebd9bd57e2935f466117020b035382",
-  "releaseNotes": "Mira 0.3.44（W8-A2c）：自动归档 HD 联系人头像到 Media Vault（默认关闭、All/Selected/Excluded、账号隔离）；来电响铃音量键静音与通知“静音”动作（静音不拒接）；来电按前台/其他应用/锁屏/FullScreen 权限分流，其他应用时仅横幅不抢占。含 0.3.43 后 9a92f25 修复。",
-  "publishedAt": "2026-12-22T05:12:01Z",
-  "versionName": "0.3.44",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.44/mira-0.3.44.apk",
-  "sizeBytes": 47116231
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.45/mira-0.3.45.apk",
+  "size": 47118899,
+  "sha256": "3facb35a6e5afbc60f1857b8ebe75ea6ed1aed60a55cdffe86ce264347731e18",
+  "releaseNotes": "Mira 0.3.45（W8-A3）：外观设置新增高刷新率开关（默认关闭，同分辨率最高刷新率，关闭/失败恢复系统默认）；聊天列表新增“已删除”“已编辑”筛选（本地 revoked/edited 派生，排除归档）。含 0.3.44 后审查残余修复（头像归档次缓存键含路径、归档失败提示）。",
+  "publishedAt": "2026-12-22T05:37:59Z",
+  "versionName": "0.3.45",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.45/mira-0.3.45.apk",
+  "sizeBytes": 47118899
 }
