@@ -1,13 +1,13 @@
 {
-  "version": "0.3.42",
-  "versionCode": 46,
+  "version": "0.3.43",
+  "versionCode": 47,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.42/mira-0.3.42.apk",
-  "size": 47045831,
-  "sha256": "78698792caf253f48da56dc5c5b8b02033bc20f2328bda731ff457031fbcc8f8",
-  "releaseNotes": "Mira 0.3.42：W8-A2 平台接入——分享到 Mira（文本/单文件落草稿、多文件显式确认逐个发送、锁定会话排除）、WhatsApp 链接（wa.me/whatsapp://send 草稿与邀请预览确认加入、handoff 交回系统、默认打开引导）、应用快捷方式（新建聊天/设置/相机静态快捷方式、最近会话动态快捷方式、固定单聊、App Lock/账号隐私规则）；717 单测；不改桥、不新增依赖。",
-  "publishedAt": "2026-12-22T04:12:32Z",
-  "versionName": "0.3.42",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.42/mira-0.3.42.apk",
-  "sizeBytes": 47045831
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.43/mira-0.3.43.apk",
+  "size": 47071911,
+  "sha256": "433999e236cb17e68a5ae289c139e3426d35732f07c2355714c3343dd9de6df0",
+  "releaseNotes": "Mira 0.3.43：W8-A2b 体验——W8-13 语音消息靠近耳朵自动切换听筒（通话中不抢占、失败回退扬声器、停止/暂停恢复）；W8-14 贴纸面板批量导入 .webp（SAF 目录、保留真实文件名、逐项成功/失败/跳过原因、上限与格式校验）；W8-17 状态发布相机（复用 B4 Camera2、权限拒绝真实提示、不自动发布）；W8-19 锁定时显示名称/消息的显式开关（默认关、仅影响应用锁、ChatLock 与全局隐藏优先、隐私警告）；另含空 wa.me 链接不再误报已有草稿的修复；770 单测；不改桥、不新增依赖。",
+  "publishedAt": "2026-12-22T04:30:07Z",
+  "versionName": "0.3.43",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.43/mira-0.3.43.apk",
+  "sizeBytes": 47071911
 }
