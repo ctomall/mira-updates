@@ -5,7 +5,7 @@
   "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.48/mira-0.3.48.apk",
   "size": 204470923,
   "sha256": "e3ca688061a52a2069afcc28dcc88a358f9531b4b345b449a75b5993df94e5ed",
-  "releaseNotes": "W9 收尾版本 0.3.48：四 ABI（arm64-v8a、x86_64、armeabi-v7a、x86）；R-10 32 位 ABI；B-16 声音贴纸播放/发送 UI；B-28 群消息/通话引擎安全重试与边界评估；WX 跨端已读/未读与历史公告分类；G-02 社群创建/公告/成员管理与 UI；R-12 频道媒体/语音/贴纸发帖与 composer UI。W9 25 个主任务功能均已实现；R-12 仍在审查复核中（审查会话未返回结论），0.3.48 包含其提交 66f75d7 + 7c6c69c；其余 G-02 等已接受。FCM 仍无 Firebase/服务端配置，真机/服务端未验证。测试 169 套件/1071 单测通过。",
+  "releaseNotes": "W9 收尾版本 0.3.48：四 ABI（arm64-v8a、x86_64、armeabi-v7a、x86）；R-10 32 位 ABI；B-16 声音贴纸播放/发送 UI；B-28 群消息/通话引擎安全重试与边界评估；WX 跨端已读/未读与历史公告分类；G-02 社群创建/公告/成员管理与 UI；R-12 频道媒体/语音/贴纸发帖与 composer UI。W9 25 个主任务功能均已实现并由审查席接受（R-12 于 2026-12-22 14:37 UTC 接受，version 27）；13 个 UI 跟进任务全部接受。FCM 仍无 Firebase/服务端配置，真机/服务端未验证。测试 169 套件/1071 单测通过。",
   "publishedAt": "2026-12-22T13:25:40Z",
   "versionName": "0.3.48",
   "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.48/mira-0.3.48.apk",
