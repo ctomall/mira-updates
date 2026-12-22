@@ -1,13 +1,13 @@
 {
-  "version": "0.3.40",
-  "versionCode": 44,
+  "version": "0.3.41",
+  "versionCode": 45,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.40/mira-0.3.40.apk",
-  "size": 46896707,
-  "sha256": "62bdd1c8a0ad8ca434f545bacc47b8f20c2403014ee3addeb32231b0fd1cf640",
-  "releaseNotes": "Mira 0.3.40：W8-A1a 本地数据与阅读体验——W8-01 联系人/群资料新增 Media·Links·Docs 信息墙（媒体/文档/链接聚合、会话本地占用、锁定会话隐藏、真实打开/未下载提示）；W8-02 存储页与信息墙支持安全删除已下载聊天媒体（仅应用私有且可重新下载的 mediaPath，跳过 view-once/状态/已撤回/锁定会话/共享引用/保险箱/贴纸/头像等受保护文件，删除前确认并显示真实释放字节，消息保留可重新下载）；W8-05 消息菜单新增「选择文字」Sheet（系统选择手柄、复制全文）；W8-11 长消息折叠与 Read more/Read less；W8-12 Updates/状态查看器可按联系人静音/恢复状态（独立于会话静音，全局隐藏开关仍可显示；不删除状态、不改服务端）；三语；无桥改动；验收清单见 docs/acceptance-0.3.40.md。",
-  "publishedAt": "2026-12-22T02:52:45Z",
-  "versionName": "0.3.40",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.40/mira-0.3.40.apk",
-  "sizeBytes": 46896707
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.41/mira-0.3.41.apk",
+  "size": 46937659,
+  "sha256": "17b250979baf36fecb7d15b125e605f182d3959397d867ab44fe6dd61a76afba",
+  "releaseNotes": "Mira 0.3.41：W8-A1b 阅读/列表/状态/转发体验——W8-06 聊天未读分隔（打开时定位首条未读，计数不一致保守不显示）+ 未读 @提及聚合条点击跳转；W8-07 聊天列表长按多选、批量置顶/静音/归档/标记已读/标记未读/删除（锁定会话不可选，部分成功重试保持原目标方向）、本地标记未读圆点与未读过滤；W8-18 群聊输入框 @提及实时着色（不改发送文本/光标）；W8-20 HD 状态去重（同 hdParentId 只显示一次，合并查看语义）；W8-21 多选转发慢速分批（首 5 个快速、之后停顿、每批长停顿）、真实进度、取消后保留已发并提示剩余未发送；三语；无桥改动；验收清单与 13 张界面截图证据见 docs/acceptance-0.3.41.md 与 docs/evidence/0.3.41/。",
+  "publishedAt": "2026-12-22T03:25:12Z",
+  "versionName": "0.3.41",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.41/mira-0.3.41.apk",
+  "sizeBytes": 46937659
 }
