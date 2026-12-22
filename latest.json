@@ -1,13 +1,13 @@
 {
-  "version": "0.3.39",
-  "versionCode": 43,
+  "version": "0.3.40",
+  "versionCode": 44,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.39/mira-0.3.39.apk",
-  "size": 46783327,
-  "sha256": "d0f90a8d0c6b778a5dbccdf795191e1b05e77dc110856dba30bc3f18d6224210",
-  "releaseNotes": "Mira 0.3.39：F-1 反馈回流（带截图）——You → 发送反馈新增应用内反馈页：填写问题描述（≤2000 字）、从系统图片/文件选择器自选最多 3 张截图（PNG/JPG/WebP，单张≤8MB、总计≤16MB，无需存储权限，不自动截屏）、可选附带已脱敏诊断日志、自动带上应用版本与设备信息；仅在点击“导出并分享”后本地生成反馈包 zip（feedback.json + diagnostics.json + screenshots/）并通过系统分享面板由用户主动回传，不自动上传、不含 API Key/JID、不写日志；旧反馈包超过 24 小时会在下次导出时清理；三语支持；验收清单与界面截图证据见 docs/acceptance-0.3.39.md 与 docs/evidence/0.3.39/。",
-  "publishedAt": "2026-12-22T01:39:57Z",
-  "versionName": "0.3.39",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.39/mira-0.3.39.apk",
-  "sizeBytes": 46783327
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.40/mira-0.3.40.apk",
+  "size": 46896707,
+  "sha256": "62bdd1c8a0ad8ca434f545bacc47b8f20c2403014ee3addeb32231b0fd1cf640",
+  "releaseNotes": "Mira 0.3.40：W8-A1a 本地数据与阅读体验——W8-01 联系人/群资料新增 Media·Links·Docs 信息墙（媒体/文档/链接聚合、会话本地占用、锁定会话隐藏、真实打开/未下载提示）；W8-02 存储页与信息墙支持安全删除已下载聊天媒体（仅应用私有且可重新下载的 mediaPath，跳过 view-once/状态/已撤回/锁定会话/共享引用/保险箱/贴纸/头像等受保护文件，删除前确认并显示真实释放字节，消息保留可重新下载）；W8-05 消息菜单新增「选择文字」Sheet（系统选择手柄、复制全文）；W8-11 长消息折叠与 Read more/Read less；W8-12 Updates/状态查看器可按联系人静音/恢复状态（独立于会话静音，全局隐藏开关仍可显示；不删除状态、不改服务端）；三语；无桥改动；验收清单见 docs/acceptance-0.3.40.md。",
+  "publishedAt": "2026-12-22T02:52:45Z",
+  "versionName": "0.3.40",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.40/mira-0.3.40.apk",
+  "sizeBytes": 46896707
 }
