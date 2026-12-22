@@ -1,13 +1,13 @@
 {
-  "version": "0.3.37",
-  "versionCode": 41,
+  "version": "0.3.38",
+  "versionCode": 42,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.37/mira-0.3.37.apk",
-  "size": 46724711,
-  "sha256": "a0e411d95597d81c0592db819b59ab2aa6ff319dfd02121fbf9de923fa4b2941",
-  "releaseNotes": "Mira 0.3.37：AI-3（AI 助手与聊天 AI 工具接入 SSE 流式逐步显示、取消保留部分内容与错误重试；AI 设置新增自定义指令（≤2000 字、优先级说明）；输入区用户触发 AI 建议回复 chips（最后一条收到消息、点击插入不自动发送、重新生成/隐藏/缓存）。真机验收清单见 docs/acceptance-0.3.37.md。",
-  "publishedAt": "2026-12-21T23:53:11Z",
-  "versionName": "0.3.37",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.37/mira-0.3.37.apk",
-  "sizeBytes": 46724711
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.38/mira-0.3.38.apk",
+  "size": 46750603,
+  "sha256": "85e43b4eb0994d05a856d195e7df9f78756f6d16472749bd48c0e404c1b82270",
+  "releaseNotes": "Mira 0.3.38：AI-4 可控性增强（Mira AI 助手可显式附加指定聊天会话的文本上下文，支持搜索选择、移除与替换，切换/新建/删除或所选会话被删自动清除，发送时才临时构造且不写入会话历史/日志；AI 设置新增翻译目标语言（跟随应用语言/English/简体中文/繁體中文）持久化，消息 AI 翻译按设置执行并在结果面板显示“翻译为：…”，空值安全隐藏；助手与聊天 AI 流式取消/中断后的部分结果明确标注“部分结果（未完成）”，保留供查看/重试但不保存为完成；输入区 AI 快捷建议缓存按消息内容指纹+baseUrl/model/temperature/自定义指令/输出语言失效，配置或语言变化自动清空；真机验收清单见 docs/acceptance-0.3.38.md）。",
+  "publishedAt": "2026-12-22T00:46:44Z",
+  "versionName": "0.3.38",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.38/mira-0.3.38.apk",
+  "sizeBytes": 46750603
 }
