@@ -1,13 +1,13 @@
 {
-  "version": "0.3.50",
-  "versionCode": 54,
+  "version": "0.3.51",
+  "versionCode": 55,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.50/mira-0.3.50.apk",
-  "size": 204556923,
-  "sha256": "b2240aa3417836135188381806deb6d1db43fa351d3047faae79bc3634bf21ca",
-  "releaseNotes": "Mira 0.3.50：四轮界面重设计。聊天页：历史公告/无正文消息改为系统提示胶囊，AI 工具/AI 建议回复改为图标 chips，壁纸降噪；联系人资料页：居中资料卡、刷新头像入卡、聊天/隐私分组与紧凑操作行、导出会话媒体行重构；附件面板：四列图标网格、彩色图标与底部取消胶囊；“我的”页：设置拆为五组、搜索按组过滤、图标重配。上述改动不改数据/协议；全量单测 174 套件/1090 用例通过，签名 release 构建成功，四 ABI 保留。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T00:58:58Z",
-  "versionName": "0.3.50",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.50/mira-0.3.50.apk",
-  "sizeBytes": 204556923
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.51/mira-0.3.51.apk",
+  "size": 204573783,
+  "sha256": "4de094208a5305a86d2f2fd486d34ac825a38a5d0519e313f594823c2f51d6c8",
+  "releaseNotes": "Mira 0.3.51：个人资料页重设计与联系人资料页功能完善。个人资料页：居中资料卡、刷新头像移入卡片、资料字段紧凑化、胶囊保存按钮与已保存状态；联系人资料页新增发消息、语音通话、视频通话快捷动作（真实权限与通话桥接）和未保存直接联系人的保存联系人入口，保存对话框文案中性化。保留标签/媒体/导出/屏蔽等既有功能；全量单测 174 套件/1090 用例通过，签名 release 构建成功，四 ABI 保留。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T01:40:22Z",
+  "versionName": "0.3.51",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.51/mira-0.3.51.apk",
+  "sizeBytes": 204573783
 }
