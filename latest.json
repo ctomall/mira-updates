@@ -1,13 +1,13 @@
 {
-  "version": "0.3.55",
-  "versionCode": 59,
+  "version": "0.3.56",
+  "versionCode": 60,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.55/mira-0.3.55.apk",
-  "size": 204671587,
-  "sha256": "07eaa7a1648a2941b8cf7176bdc944d784d6f1fe29662f4a18264b0ca6d8a154",
-  "releaseNotes": "Mira 0.3.55：文字消息气泡内新增“翻译”按钮，点击后在原气泡内显示译文（保留原文，支持流式、部分/错误提示、复制、插入、重试、取消、关闭）；长按“AI 翻译”仍可用；媒体 caption 等非文字气泡保留原下方译文卡回退。全量单测 175 套件/1096 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T03:33:01Z",
-  "versionName": "0.3.55",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.55/mira-0.3.55.apk",
-  "sizeBytes": 204671587
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.56/mira-0.3.56.apk",
+  "size": 204688523,
+  "sha256": "516494d07a909270d03db49d1109cf5f2a4421e098b7d61577b0c0720c1c6cc5",
+  "releaseNotes": "Mira 0.3.56：聊天 AI 操作栏收进加号附件面板；加号旁新增草稿一键翻译并替换（按对方语言，忙碌可取消，失败/部分/编辑回退结果面板）；聊天顶部改为三段式（返回 / 可点击头像信息 / 更多），信息栏增加对方时区与当地当前时间，点击进入联系人/群资料；底部导航改为四入口 + 中央橙色 AI 助手圆钮（默认紧凑底部保留 Calls/Contacts/Chats/You，Updates 让位）。全量单测 177 套件/1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T04:58:48Z",
+  "versionName": "0.3.56",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.56/mira-0.3.56.apk",
+  "sizeBytes": 204688523
 }
