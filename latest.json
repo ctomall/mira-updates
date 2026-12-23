@@ -1,13 +1,13 @@
 {
-  "version": "0.3.49",
-  "versionCode": 53,
+  "version": "0.3.50",
+  "versionCode": 54,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.49/mira-0.3.49.apk",
-  "size": 204536175,
-  "sha256": "7bf3e967efb7949cfae3ac1f30798fd5b0409838dbfe8b5202dc79e18123f4d6",
-  "releaseNotes": "Mira 0.3.49：W10 页面动效优化。二级页面推入/返回转场（M-08）；目录列表行按压反馈统一（M-09）；目录首屏列表落位（M-10）；AI 对话新消息入场（M-11）。四项均完成最小 demo、真实接入并由审查席接受；全量单测 173 套件/1084 用例通过，签名 release 构建成功，四 ABI 保留。真机/仪器化动效、手势、无障碍与性能未验证。",
-  "publishedAt": "2026-12-22T23:39:48Z",
-  "versionName": "0.3.49",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.49/mira-0.3.49.apk",
-  "sizeBytes": 204536175
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.50/mira-0.3.50.apk",
+  "size": 204556923,
+  "sha256": "b2240aa3417836135188381806deb6d1db43fa351d3047faae79bc3634bf21ca",
+  "releaseNotes": "Mira 0.3.50：四轮界面重设计。聊天页：历史公告/无正文消息改为系统提示胶囊，AI 工具/AI 建议回复改为图标 chips，壁纸降噪；联系人资料页：居中资料卡、刷新头像入卡、聊天/隐私分组与紧凑操作行、导出会话媒体行重构；附件面板：四列图标网格、彩色图标与底部取消胶囊；“我的”页：设置拆为五组、搜索按组过滤、图标重配。上述改动不改数据/协议；全量单测 174 套件/1090 用例通过，签名 release 构建成功，四 ABI 保留。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T00:58:58Z",
+  "versionName": "0.3.50",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.50/mira-0.3.50.apk",
+  "sizeBytes": 204556923
 }
