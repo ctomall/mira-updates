@@ -1,13 +1,13 @@
 {
-  "version": "0.3.51",
-  "versionCode": 55,
+  "version": "0.3.52",
+  "versionCode": 56,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.51/mira-0.3.51.apk",
-  "size": 204573783,
-  "sha256": "4de094208a5305a86d2f2fd486d34ac825a38a5d0519e313f594823c2f51d6c8",
-  "releaseNotes": "Mira 0.3.51：个人资料页重设计与联系人资料页功能完善。个人资料页：居中资料卡、刷新头像移入卡片、资料字段紧凑化、胶囊保存按钮与已保存状态；联系人资料页新增发消息、语音通话、视频通话快捷动作（真实权限与通话桥接）和未保存直接联系人的保存联系人入口，保存对话框文案中性化。保留标签/媒体/导出/屏蔽等既有功能；全量单测 174 套件/1090 用例通过，签名 release 构建成功，四 ABI 保留。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T01:40:22Z",
-  "versionName": "0.3.51",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.51/mira-0.3.51.apk",
-  "sizeBytes": 204573783
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.52/mira-0.3.52.apk",
+  "size": 204593591,
+  "sha256": "a882a08003f96c7c7f3e3b21a4f75bb9b53e9544b8c419b2439eb51efc5e6dfc",
+  "releaseNotes": "Mira 0.3.52：通话页功能与页面完善。Calls 列表新增全部/未接/呼入/呼出过滤与独立空态，通话行改用联系人或群头像并叠加通话类型/未接徽标；通话记录刷新收进标题栏，保留刷新中/成功/失败+重试状态；通话结束页新增“再次拨打”，经真实权限检查与 startOutgoing 发起，失败显示真实错误。保留本地分页、加载更多、点击回拨、群通话实验标识与既有桥接语义；全量单测 174 套件/1091 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T01:58:39Z",
+  "versionName": "0.3.52",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.52/mira-0.3.52.apk",
+  "sizeBytes": 204593591
 }
