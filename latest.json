@@ -1,13 +1,13 @@
 {
-  "version": "0.3.54",
-  "versionCode": 58,
+  "version": "0.3.55",
+  "versionCode": 59,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.54/mira-0.3.54.apk",
-  "size": 204654783,
-  "sha256": "f9c03dc6da212b8fe5cc311de6ec88fdb79c2e919a173adecd26e08a54e9448e",
-  "releaseNotes": "Mira 0.3.54：底部导航改为带常驻文字标签与滑动胶囊指示的浮动导航坞；聊天页顶部导航改为悬浮胶囊头部，左侧返回图标+头像/名称/状态，右侧更多操作；保留页面路由、宽屏布局、锁屏隐藏、聊天 AI 与翻译等既有行为。全量单测 175 套件/1096 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T03:16:41Z",
-  "versionName": "0.3.54",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.54/mira-0.3.54.apk",
-  "sizeBytes": 204654783
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.55/mira-0.3.55.apk",
+  "size": 204671587,
+  "sha256": "07eaa7a1648a2941b8cf7176bdc944d784d6f1fe29662f4a18264b0ca6d8a154",
+  "releaseNotes": "Mira 0.3.55：文字消息气泡内新增“翻译”按钮，点击后在原气泡内显示译文（保留原文，支持流式、部分/错误提示、复制、插入、重试、取消、关闭）；长按“AI 翻译”仍可用；媒体 caption 等非文字气泡保留原下方译文卡回退。全量单测 175 套件/1096 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T03:33:01Z",
+  "versionName": "0.3.55",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.55/mira-0.3.55.apk",
+  "sizeBytes": 204671587
 }
