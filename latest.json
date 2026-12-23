@@ -1,13 +1,13 @@
 {
-  "version": "0.3.62",
-  "versionCode": 66,
+  "version": "0.3.63",
+  "versionCode": 67,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.62/mira-0.3.62.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.63/mira-0.3.63.apk",
   "size": 204726739,
-  "sha256": "cfecaa54a5875918a09e62778ad64c3c69fe6c29293a5be41744703cc474d852",
-  "releaseNotes": "Mira 0.3.62：建立可复跑的 UI 自动截图基线。接入 Robolectric 4.18.1 + Roborazzi 1.80.0 JVM 渲染；新增 MiraVisualBaselineTest 26 张基线（Chats、Updates、Chat、AI、Profile、Call、Onboarding QR、Pairing code、Notifications、Chat settings、You；覆盖 Light/Dark/AMOLED、320/390dp、100/200% 字号），docs/evidence/0.3.62 带 manifest 与 SHA-256；新增 scripts/ui_evidence.sh 和 manifest 校验工具。仅 G2 证据，不能替代真机 TalkBack/IME/触控/动效/60fps。基线已暴露 320@200% Chat 顶栏遮挡与标题截断，将由 adaptive-typography 任务修复。全量 179 套件/1138 单测通过；本版不改界面行为，真机仍 PARTIAL。",
-  "publishedAt": "2026-12-23T23:47:00Z",
-  "versionName": "0.3.62",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.62/mira-0.3.62.apk",
+  "sha256": "0f5dc260d0a6f8aae9fbff8be986b0b93a780fbe7969b6b31b81f70829125d4f",
+  "releaseNotes": "Mira 0.3.63：统一 IME、导航与安全区。Chat 的消息视口现在随键盘 remeasure（紧凑与宽屏 pane 都消费 IME）；StatusViewer 底部操作栏改为文档流，不再叠盖长状态文末，滚动区底部留白由 96dp 收到 24dp；StatusComposer、Newsletter、AlbumSend、SoundSticker、GroupCall、QR 邀请/我的码/扫描、AI 设置/工作台统一用 safeDrawing，移除重复 insets 并让滚动区 weight(1f)，QR 三个全屏页改为内容可滚；MiraBottomSheet 底边同时避让 IME 与 navigation。全量 179 套件/1138 单测通过，签名构建成功。未真机验证 IME/TalkBack/触控，仍 PARTIAL。",
+  "publishedAt": "2026-12-23T23:55:58Z",
+  "versionName": "0.3.63",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.63/mira-0.3.63.apk",
   "sizeBytes": 204726739
 }
