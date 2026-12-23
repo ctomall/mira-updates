@@ -1,13 +1,13 @@
 {
-  "version": "0.3.57",
-  "versionCode": 61,
+  "version": "0.3.58",
+  "versionCode": 62,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.57/mira-0.3.57.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.58/mira-0.3.58.apk",
   "size": 204707407,
-  "sha256": "a1f0f115262e00896356ff30901021d49ea9e9d9f580049abae44b7bc108f5d3",
-  "releaseNotes": "Mira 0.3.57：重新优化“我的”页面全部视觉：详情页统一悬浮玻璃胶囊头部、分组卡片 18dp 圆角与柔和描边、“我的”主页蓝色→靛蓝渐变个人资料头图；覆盖 AI 助手/工作台/设置、外观、应用锁、保险库、账号、隐私、隐身、归档、通知、聊天、存储、帮助、关于、诊断、反馈等全部“我的”子页。同时包含 AI 助手的完整重设计与 6 个页面头部状态栏遮挡修复。全量单测 177 套件/1105 用例通过，签名 release 构建成功。本轮为统一设计系统升级，未逐页重写业务字段；真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T05:36:15Z",
-  "versionName": "0.3.57",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.57/mira-0.3.57.apk",
+  "sha256": "a65c027a1758dd8101543b2976b46633558230808a0b6eccdc9ff8ff73f78c79",
+  "releaseNotes": "Mira 0.3.58：修复 AI 助手页点击输入框弹出键盘时消息列表与空态跟随上移。现在键盘只移动底部输入区，消息列表保持固定视口；长对话底部保留 112dp 滚动安全留白。全量单测 177 套件/1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T06:24:40Z",
+  "versionName": "0.3.58",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.58/mira-0.3.58.apk",
   "sizeBytes": 204707407
 }
