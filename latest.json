@@ -1,13 +1,13 @@
 {
-  "version": "0.3.52",
-  "versionCode": 56,
+  "version": "0.3.53",
+  "versionCode": 57,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.52/mira-0.3.52.apk",
-  "size": 204593591,
-  "sha256": "a882a08003f96c7c7f3e3b21a4f75bb9b53e9544b8c419b2439eb51efc5e6dfc",
-  "releaseNotes": "Mira 0.3.52：通话页功能与页面完善。Calls 列表新增全部/未接/呼入/呼出过滤与独立空态，通话行改用联系人或群头像并叠加通话类型/未接徽标；通话记录刷新收进标题栏，保留刷新中/成功/失败+重试状态；通话结束页新增“再次拨打”，经真实权限检查与 startOutgoing 发起，失败显示真实错误。保留本地分页、加载更多、点击回拨、群通话实验标识与既有桥接语义；全量单测 174 套件/1091 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T01:58:39Z",
-  "versionName": "0.3.52",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.52/mira-0.3.52.apk",
-  "sizeBytes": 204593591
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.53/mira-0.3.53.apk",
+  "size": 204654779,
+  "sha256": "42edf7fe82de4d8e15d7f3dc01b036f303669bb06e353fd55ccd935d33ba5087",
+  "releaseNotes": "Mira 0.3.53：聊天单条消息翻译改为消息下方内联译文卡（流式、取消、重试、复制、插入、关闭，AI 未就绪回退设置/同意）；底部 AI 辅助区域重做（统一 AI 操作坞、卡片化工具面板、建议回复与结果 Sheet 优化）；新增 AI 工作台（翻译/润色/解释/总结/回复草稿五种文本工具、最近 Mira AI 会话、打开指定或新建会话）；联系人列表点击联系人改为进入资料页（新建聊天选择器仍直接开聊）。全量单测 175 套件/1096 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T02:57:11Z",
+  "versionName": "0.3.53",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.53/mira-0.3.53.apk",
+  "sizeBytes": 204654779
 }
