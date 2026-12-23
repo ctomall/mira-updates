@@ -1,13 +1,13 @@
 {
-  "version": "0.3.56",
-  "versionCode": 60,
+  "version": "0.3.57",
+  "versionCode": 61,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.56/mira-0.3.56.apk",
-  "size": 204688523,
-  "sha256": "516494d07a909270d03db49d1109cf5f2a4421e098b7d61577b0c0720c1c6cc5",
-  "releaseNotes": "Mira 0.3.56：聊天 AI 操作栏收进加号附件面板；加号旁新增草稿一键翻译并替换（按对方语言，忙碌可取消，失败/部分/编辑回退结果面板）；聊天顶部改为三段式（返回 / 可点击头像信息 / 更多），信息栏增加对方时区与当地当前时间，点击进入联系人/群资料；底部导航改为四入口 + 中央橙色 AI 助手圆钮（默认紧凑底部保留 Calls/Contacts/Chats/You，Updates 让位）。全量单测 177 套件/1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T04:58:48Z",
-  "versionName": "0.3.56",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.56/mira-0.3.56.apk",
-  "sizeBytes": 204688523
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.57/mira-0.3.57.apk",
+  "size": 204707407,
+  "sha256": "a1f0f115262e00896356ff30901021d49ea9e9d9f580049abae44b7bc108f5d3",
+  "releaseNotes": "Mira 0.3.57：重新优化“我的”页面全部视觉：详情页统一悬浮玻璃胶囊头部、分组卡片 18dp 圆角与柔和描边、“我的”主页蓝色→靛蓝渐变个人资料头图；覆盖 AI 助手/工作台/设置、外观、应用锁、保险库、账号、隐私、隐身、归档、通知、聊天、存储、帮助、关于、诊断、反馈等全部“我的”子页。同时包含 AI 助手的完整重设计与 6 个页面头部状态栏遮挡修复。全量单测 177 套件/1105 用例通过，签名 release 构建成功。本轮为统一设计系统升级，未逐页重写业务字段；真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T05:36:15Z",
+  "versionName": "0.3.57",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.57/mira-0.3.57.apk",
+  "sizeBytes": 204707407
 }
