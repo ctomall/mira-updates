@@ -1,13 +1,13 @@
 {
-  "version": "0.3.61",
-  "versionCode": 65,
+  "version": "0.3.62",
+  "versionCode": 66,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.61/mira-0.3.61.apk",
-  "size": 204726743,
-  "sha256": "4e581e21d408c98b954dc783f10ed2664e16b90e09c2998d3a045370d35e3f95",
-  "releaseNotes": "Mira 0.3.61：恢复手机端 Updates 可达性。保留现有四入口 + 中央 AI 的紧凑底栏；默认 5 个 tab 的紧凑布局现在可从 Chats 页头以 1 次点击进入 Updates 全屏子页，顶部/系统返回回到 Chats；移除窄屏下把 Updates 静默改回 Chats 的逻辑，宽窄切换保持 Updates 选中；子页隐藏底栏并只保留 navigationBarsPadding + 24dp，根页面/宽屏行为不变；LargeTitleTopBar 展开态为双操作按钮预留标题空间。新增 3 个标签逻辑单测，全量 178 套件/1112 用例通过，签名 release 构建成功。未执行真机/截图验证。",
-  "publishedAt": "2026-12-23T23:28:56Z",
-  "versionName": "0.3.61",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.61/mira-0.3.61.apk",
-  "sizeBytes": 204726743
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.62/mira-0.3.62.apk",
+  "size": 204726739,
+  "sha256": "cfecaa54a5875918a09e62778ad64c3c69fe6c29293a5be41744703cc474d852",
+  "releaseNotes": "Mira 0.3.62：建立可复跑的 UI 自动截图基线。接入 Robolectric 4.18.1 + Roborazzi 1.80.0 JVM 渲染；新增 MiraVisualBaselineTest 26 张基线（Chats、Updates、Chat、AI、Profile、Call、Onboarding QR、Pairing code、Notifications、Chat settings、You；覆盖 Light/Dark/AMOLED、320/390dp、100/200% 字号），docs/evidence/0.3.62 带 manifest 与 SHA-256；新增 scripts/ui_evidence.sh 和 manifest 校验工具。仅 G2 证据，不能替代真机 TalkBack/IME/触控/动效/60fps。基线已暴露 320@200% Chat 顶栏遮挡与标题截断，将由 adaptive-typography 任务修复。全量 179 套件/1138 单测通过；本版不改界面行为，真机仍 PARTIAL。",
+  "publishedAt": "2026-12-23T23:47:00Z",
+  "versionName": "0.3.62",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.62/mira-0.3.62.apk",
+  "sizeBytes": 204726739
 }
