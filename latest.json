@@ -1,13 +1,13 @@
 {
-  "version": "0.3.58",
-  "versionCode": 62,
+  "version": "0.3.59",
+  "versionCode": 63,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.58/mira-0.3.58.apk",
-  "size": 204707407,
-  "sha256": "a65c027a1758dd8101543b2976b46633558230808a0b6eccdc9ff8ff73f78c79",
-  "releaseNotes": "Mira 0.3.58：修复 AI 助手页点击输入框弹出键盘时消息列表与空态跟随上移。现在键盘只移动底部输入区，消息列表保持固定视口；长对话底部保留 112dp 滚动安全留白。全量单测 177 套件/1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
-  "publishedAt": "2026-12-23T06:24:40Z",
-  "versionName": "0.3.58",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.58/mira-0.3.58.apk",
-  "sizeBytes": 204707407
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.59/mira-0.3.59.apk",
+  "size": 204709831,
+  "sha256": "9fb8e08f56c499f50d2f57f8b91f8e1a13b06fab0c599bbe7633e7e04c58fac9",
+  "releaseNotes": "Mira 0.3.59：个人资料页完善。资料卡加入淡蓝渐变与头像光晕；展示用户名 @username；电话和用户名支持一键复制并显示 Toast；刷新头像与“我的二维码”并排；名字/关于加入占位文字，关于支持最多 4 行多行输入；内容未改动时禁用保存，空名字仍禁止保存，关于可保存为空以清除状态。全量单测 177 套件、1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证；当前仍不支持更换头像和编辑用户名。",
+  "publishedAt": "2026-12-23T07:24:18Z",
+  "versionName": "0.3.59",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.59/mira-0.3.59.apk",
+  "sizeBytes": 204709831
 }
