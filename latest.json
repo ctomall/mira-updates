@@ -1,13 +1,13 @@
 {
-  "version": "0.3.59",
-  "versionCode": 63,
+  "version": "0.3.60",
+  "versionCode": 64,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.59/mira-0.3.59.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.60/mira-0.3.60.apk",
   "size": 204709831,
-  "sha256": "9fb8e08f56c499f50d2f57f8b91f8e1a13b06fab0c599bbe7633e7e04c58fac9",
-  "releaseNotes": "Mira 0.3.59：个人资料页完善。资料卡加入淡蓝渐变与头像光晕；展示用户名 @username；电话和用户名支持一键复制并显示 Toast；刷新头像与“我的二维码”并排；名字/关于加入占位文字，关于支持最多 4 行多行输入；内容未改动时禁用保存，空名字仍禁止保存，关于可保存为空以清除状态。全量单测 177 套件、1105 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证；当前仍不支持更换头像和编辑用户名。",
-  "publishedAt": "2026-12-23T07:24:18Z",
-  "versionName": "0.3.59",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.59/mira-0.3.59.apk",
+  "sha256": "41bb06cb40045ffd04b5174447d7b63eff15c8b01705bf04454b9181d156d7a0",
+  "releaseNotes": "Mira 0.3.60：统一配色方案。保留现有四入口 + 中央 AI 底部导航；新增 Mira AI 专用色彩令牌（aiAccent、aiAccentTop、aiAccentText、onAi），AI 圆钮、AI 助手和部分结果提示不再借用警告橙或硬编码颜色；Switch、按钮与选中态统一使用可自定义界面强调色；资料页头图改为跟随强调色的同色系渐变；调整浅色/深色 labelSecondary、labelTertiary 对比度，绿色填充前景统一使用 onBrand 深色内容色。新增 4 个配色对比度单测，全量 178 套件/1109 用例通过，签名 release 构建成功。真机/仪器化与最终视觉未验证。",
+  "publishedAt": "2026-12-23T08:38:18Z",
+  "versionName": "0.3.60",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.60/mira-0.3.60.apk",
   "sizeBytes": 204709831
 }
