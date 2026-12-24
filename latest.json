@@ -1,13 +1,13 @@
 {
-  "version": "0.3.81",
-  "versionCode": 85,
+  "version": "0.3.82",
+  "versionCode": 86,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.81/mira-0.3.81.apk",
-  "size": 204727763,
-  "sha256": "b81d50b90f85282d9c167981e3e3591f6a16492e256d1da7bb90fc2ee0fe27ca",
-  "releaseNotes": "Mira 0.3.81：reduce-motion 运行期动态响应。rememberMiraReduceMotion 改为 mutableStateOf + DisposableEffect + ContentObserver，监听系统动画时长/过渡动画两项设置并在变化时重组；离开组合注销 observer。以前只 remember 一次，改系统设置要重启页面才生效。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:48:28Z",
-  "versionName": "0.3.81",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.81/mira-0.3.81.apk",
-  "sizeBytes": 204727763
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.82/mira-0.3.82.apk",
+  "size": 204727759,
+  "sha256": "2386a971f844dca30afa82db790b2849b79ce6fc80131be3862b0b7a3d48e5c7",
+  "releaseNotes": "Mira 0.3.82：OnboardingDots 尊重减少动效。reduce-motion 开时三颗点静态显示（alpha 0.75），不创建 rememberInfiniteTransition，不再 700ms 呼吸；关闭时保留原无限动画。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:53:56Z",
+  "versionName": "0.3.82",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.82/mira-0.3.82.apk",
+  "sizeBytes": 204727759
 }
