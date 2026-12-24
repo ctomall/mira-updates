@@ -1,13 +1,13 @@
 {
-  "version": "0.3.88",
-  "versionCode": 92,
+  "version": "0.3.89",
+  "versionCode": 93,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.88/mira-0.3.88.apk",
-  "size": 204727759,
-  "sha256": "9117fc01a6f0c62be1d6d1049af7e8e8ad2e78fa6813541b7b0434deced42df2",
-  "releaseNotes": "Mira 0.3.88：Profile 草稿旋转保存。name/about/nameDirty/aboutDirty 从 remember 改为 rememberSaveable，旋转/配置变化重建后保留未保存的姓名/关于草稿与编辑状态；仍保留 0.3.80 的字段互不覆盖逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:29:32Z",
-  "versionName": "0.3.88",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.88/mira-0.3.88.apk",
-  "sizeBytes": 204727759
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.89/mira-0.3.89.apk",
+  "size": 204727763,
+  "sha256": "c8485d303f09950c1d42e94973607d80c646d49936bac9f6af2f8f998f589c80",
+  "releaseNotes": "Mira 0.3.89：对比度第一收敛。Light/Dark 的 accentBlue 从 007AFF/0A84FF 统一到 0066CC，systemRed 从 FF3B30/FF453A 统一到 D70015；白字在 accentBlue 上约 5.57:1、在白底红色文字上约 5.38:1。全量 179 套件/1138 单测通过，签名构建成功。其它 accent 预设/systemOrange 与气泡专用 token 仍待做。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:34:56Z",
+  "versionName": "0.3.89",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.89/mira-0.3.89.apk",
+  "sizeBytes": 204727763
 }
