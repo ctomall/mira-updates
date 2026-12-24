@@ -1,13 +1,13 @@
 {
-  "version": "0.3.72",
-  "versionCode": 76,
+  "version": "0.3.73",
+  "versionCode": 77,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.72/mira-0.3.72.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.73/mira-0.3.73.apk",
   "size": 204726739,
-  "sha256": "53a62c9e59df9e8f6d79a9ce89af90145d01824edd025418a3778165d8c6aad1",
-  "releaseNotes": "Mira 0.3.72：附件面板 ChatAttachmentSheetContent 增加 verticalScroll，四列附件网格与 AI 工具条在矮屏/200% 字号下可滚到取消；消息长按 Sheet 已可滚动。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，Sheet 拖拽/固定 footer 仍待做。",
-  "publishedAt": "2026-12-24T00:52:42Z",
-  "versionName": "0.3.72",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.72/mira-0.3.72.apk",
+  "sha256": "02cdc45178b05e050a56d9a57192b65d66287f454db410ecc9c15356dca79092",
+  "releaseNotes": "Mira 0.3.73：消息操作 Sheet 的标签允许最多 2 行（行高 min 48dp 自然增长），200% 字号/长译文操作名称不再被单行硬裁切；配合前两版可滚动 Sheet。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:58:10Z",
+  "versionName": "0.3.73",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.73/mira-0.3.73.apk",
   "sizeBytes": 204726739
 }
