@@ -1,13 +1,13 @@
 {
-  "version": "0.3.63",
-  "versionCode": 67,
+  "version": "0.3.64",
+  "versionCode": 68,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.63/mira-0.3.63.apk",
-  "size": 204726739,
-  "sha256": "0f5dc260d0a6f8aae9fbff8be986b0b93a780fbe7969b6b31b81f70829125d4f",
-  "releaseNotes": "Mira 0.3.63：统一 IME、导航与安全区。Chat 的消息视口现在随键盘 remeasure（紧凑与宽屏 pane 都消费 IME）；StatusViewer 底部操作栏改为文档流，不再叠盖长状态文末，滚动区底部留白由 96dp 收到 24dp；StatusComposer、Newsletter、AlbumSend、SoundSticker、GroupCall、QR 邀请/我的码/扫描、AI 设置/工作台统一用 safeDrawing，移除重复 insets 并让滚动区 weight(1f)，QR 三个全屏页改为内容可滚；MiraBottomSheet 底边同时避让 IME 与 navigation。全量 179 套件/1138 单测通过，签名构建成功。未真机验证 IME/TalkBack/触控，仍 PARTIAL。",
-  "publishedAt": "2026-12-23T23:55:58Z",
-  "versionName": "0.3.63",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.63/mira-0.3.63.apk",
-  "sizeBytes": 204726739
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.64/mira-0.3.64.apk",
+  "size": 204726743,
+  "sha256": "80cc1206dfcad51f65b8bc3b31894280ef373e91c38d85ca2b6383cfe735134d",
+  "releaseNotes": "Mira 0.3.64：大字号/窄屏适配第一批。ChatTopBar 恢复态可增高，标题最多 2 行、时钟让位且仍保留信息页；ChatCell、GlassTopBar、IosSearchField、FilterChipRow 改用 heightIn + 文字换行/增长，Chats 320dp@200% 不再截断名称与预览；MessageInputBar 恢复态增高、输入可多行、空态隐藏相机与草稿翻译入口，320dp@200% 文字区约 196dp，脚本基线已更新到 docs/evidence/0.3.64；Dock 在 200% 转图标模式并加选中下划线。全量 179 套件/1138 单测通过。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:07:08Z",
+  "versionName": "0.3.64",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.64/mira-0.3.64.apk",
+  "sizeBytes": 204726743
 }
