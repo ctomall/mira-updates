@@ -1,13 +1,13 @@
 {
-  "version": "0.3.82",
-  "versionCode": 86,
+  "version": "0.3.83",
+  "versionCode": 87,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.82/mira-0.3.82.apk",
-  "size": 204727759,
-  "sha256": "2386a971f844dca30afa82db790b2849b79ce6fc80131be3862b0b7a3d48e5c7",
-  "releaseNotes": "Mira 0.3.82：OnboardingDots 尊重减少动效。reduce-motion 开时三颗点静态显示（alpha 0.75），不创建 rememberInfiniteTransition，不再 700ms 呼吸；关闭时保留原无限动画。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:53:56Z",
-  "versionName": "0.3.82",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.82/mira-0.3.82.apk",
-  "sizeBytes": 204727759
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.83/mira-0.3.83.apk",
+  "size": 204727763,
+  "sha256": "1963081625603a505eab217b69bab5caad0c1c0cb933d2b541a194dc3ec99ebe",
+  "releaseNotes": "Mira 0.3.83：减少动效开启时，MiraBottomSheet 拖拽取消或未达关闭阈值的回弹改为 snapTo(0f)，不再播放 sheetSpring；正常模式保留回弹。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:59:09Z",
+  "versionName": "0.3.83",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.83/mira-0.3.83.apk",
+  "sizeBytes": 204727763
 }
