@@ -1,13 +1,13 @@
 {
-  "version": "0.3.93",
-  "versionCode": 97,
+  "version": "0.3.94",
+  "versionCode": 98,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.93/mira-0.3.93.apk",
-  "size": 204727763,
-  "sha256": "0c2cefd416180d4b72a156d2dd03999eb133760bc5c3ee2ea90e26e68efe70d1",
-  "releaseNotes": "Mira 0.3.93：AI 用户主动取消不再当错误。onFailure 中检测 AiClientException.kind==CANCELLED，errorRes=null，不显示红色错误横幅；保留当前已显示的流式部分文本。真实超时/网络等错误仍显示提示。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T03:00:52Z",
-  "versionName": "0.3.93",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.93/mira-0.3.93.apk",
-  "sizeBytes": 204727763
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.94/mira-0.3.94.apk",
+  "size": 204727759,
+  "sha256": "01c774750d6644284acd437e608c8aa76ed39708098e06f97498ac235bb76409",
+  "releaseNotes": "Mira 0.3.94：AI 助手输入框草稿与历史搜索查询改用 rememberSaveable，旋转/配置变化后保留未发送输入与搜索词；不改变发送与保存逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机旋转验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T03:06:30Z",
+  "versionName": "0.3.94",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.94/mira-0.3.94.apk",
+  "sizeBytes": 204727759
 }
