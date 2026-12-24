@@ -1,13 +1,13 @@
 {
-  "version": "0.3.67",
-  "versionCode": 71,
+  "version": "0.3.68",
+  "versionCode": 72,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.67/mira-0.3.67.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.68/mira-0.3.68.apk",
   "size": 204726739,
-  "sha256": "c6983dd33d09148987ccb5eae0359bc2ef5008069613cd0a8df38398cc4f04cb",
-  "releaseNotes": "Mira 0.3.67：MiraSwitch 触控区从 44×26dp 扩为 44×44dp（视觉轨道保持 44×26dp），保留 Role.Switch/checked 语义；全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:25:09Z",
-  "versionName": "0.3.67",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.67/mira-0.3.67.apk",
+  "sha256": "98cde7d3cf675a532d7741f75ee44e45b298ed986a944427b7e190c9fbb29f7b",
+  "releaseNotes": "Mira 0.3.68：共享 W3TextButton 允许最多 2 行，200% 字号/长译文按钮不再单行硬截断；沿用上版 44dp 最小触控高度。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:31:03Z",
+  "versionName": "0.3.68",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.68/mira-0.3.68.apk",
   "sizeBytes": 204726739
 }
