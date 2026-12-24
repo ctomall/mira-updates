@@ -1,13 +1,13 @@
 {
-  "version": "0.3.87",
-  "versionCode": 91,
+  "version": "0.3.88",
+  "versionCode": 92,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.87/mira-0.3.87.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.88/mira-0.3.88.apk",
   "size": 204727759,
-  "sha256": "565131eef405cf28144ab5723fce50a18977f8e1b4f1a42b2023fc3411dcb40c",
-  "releaseNotes": "Mira 0.3.87：MiraSwitch 新增切换触觉反馈（HapticFeedbackType ToggleOn/ToggleOff，跟随系统触觉设置）；仅切换触觉，不新增滚动/装饰震动。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:24:34Z",
-  "versionName": "0.3.87",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.87/mira-0.3.87.apk",
+  "sha256": "9117fc01a6f0c62be1d6d1049af7e8e8ad2e78fa6813541b7b0434deced42df2",
+  "releaseNotes": "Mira 0.3.88：Profile 草稿旋转保存。name/about/nameDirty/aboutDirty 从 remember 改为 rememberSaveable，旋转/配置变化重建后保留未保存的姓名/关于草稿与编辑状态；仍保留 0.3.80 的字段互不覆盖逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:29:32Z",
+  "versionName": "0.3.88",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.88/mira-0.3.88.apk",
   "sizeBytes": 204727759
 }
