@@ -1,13 +1,13 @@
 {
-  "version": "0.3.89",
-  "versionCode": 93,
+  "version": "0.3.90",
+  "versionCode": 94,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.89/mira-0.3.89.apk",
-  "size": 204727763,
-  "sha256": "c8485d303f09950c1d42e94973607d80c646d49936bac9f6af2f8f998f589c80",
-  "releaseNotes": "Mira 0.3.89：对比度第一收敛。Light/Dark 的 accentBlue 从 007AFF/0A84FF 统一到 0066CC，systemRed 从 FF3B30/FF453A 统一到 D70015；白字在 accentBlue 上约 5.57:1、在白底红色文字上约 5.38:1。全量 179 套件/1138 单测通过，签名构建成功。其它 accent 预设/systemOrange 与气泡专用 token 仍待做。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:34:56Z",
-  "versionName": "0.3.89",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.89/mira-0.3.89.apk",
-  "sizeBytes": 204727763
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.90/mira-0.3.90.apk",
+  "size": 204727759,
+  "sha256": "5d2a1b1e53aba6f8802257d2656e9499311546f3ca8df71c8f5a820f24a1080d",
+  "releaseNotes": "Mira 0.3.90：Light systemOrange 从 FF9500 调为 B25000（白底 5.2:1）。尝试同时加深 accentGreen 时既有 MiraColorSystemTest.brandInkMeetsAaOnGreenBrandFills 失败（onBrand 已按亮绿配好），已撤回 accentGreen 改动，只保留 orange。全量 179 套件/1138 单测通过，签名构建成功。其它 accent 预设、深色橙、气泡 token 仍待做。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:43:34Z",
+  "versionName": "0.3.90",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.90/mira-0.3.90.apk",
+  "sizeBytes": 204727759
 }
