@@ -1,13 +1,13 @@
 {
-  "version": "0.3.92",
-  "versionCode": 96,
+  "version": "0.3.93",
+  "versionCode": 97,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.92/mira-0.3.92.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.93/mira-0.3.93.apk",
   "size": 204727763,
-  "sha256": "b7558160a4eb3087298d28f34ba0021455fb731a1bd8cd397fafb1697ec83560",
-  "releaseNotes": "Mira 0.3.92：AI 思考状态无障碍增强。AiAssistantThinkingRow 的思考提示 Row 加 semantics { liveRegion = LiveRegionMode.Polite }，屏幕阅读器会在状态出现时播报“AI 正在思考”而不是静默等待。全量 179 套件/1138 单测通过，签名构建成功。未真机 TalkBack 验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:54:56Z",
-  "versionName": "0.3.92",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.92/mira-0.3.92.apk",
+  "sha256": "0c2cefd416180d4b72a156d2dd03999eb133760bc5c3ee2ea90e26e68efe70d1",
+  "releaseNotes": "Mira 0.3.93：AI 用户主动取消不再当错误。onFailure 中检测 AiClientException.kind==CANCELLED，errorRes=null，不显示红色错误横幅；保留当前已显示的流式部分文本。真实超时/网络等错误仍显示提示。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T03:00:52Z",
+  "versionName": "0.3.93",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.93/mira-0.3.93.apk",
   "sizeBytes": 204727763
 }
