@@ -1,13 +1,13 @@
 {
-  "version": "0.3.94",
-  "versionCode": 98,
+  "version": "0.3.95",
+  "versionCode": 99,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.94/mira-0.3.94.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.95/mira-0.3.95.apk",
   "size": 204727759,
-  "sha256": "01c774750d6644284acd437e608c8aa76ed39708098e06f97498ac235bb76409",
-  "releaseNotes": "Mira 0.3.94：AI 助手输入框草稿与历史搜索查询改用 rememberSaveable，旋转/配置变化后保留未发送输入与搜索词；不改变发送与保存逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机旋转验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T03:06:30Z",
-  "versionName": "0.3.94",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.94/mira-0.3.94.apk",
+  "sha256": "2325d14513bde8027eb8544ec704dd4f2baf1fe5b86c7bd89911d6f99bcf6a42",
+  "releaseNotes": "Mira 0.3.95：Privacy 保存期间的选择不再静默丢失。onSelect 改为本地 submitSelection：busy 时把最新 category/value 记入 pendingSelection，当前保存完成（成功或失败）后自动提交最新选择；连续点多个只保留最后一个。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T03:13:16Z",
+  "versionName": "0.3.95",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.95/mira-0.3.95.apk",
   "sizeBytes": 204727759
 }
