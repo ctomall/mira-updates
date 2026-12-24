@@ -1,13 +1,13 @@
 {
-  "version": "0.3.66",
-  "versionCode": 70,
+  "version": "0.3.67",
+  "versionCode": 71,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.66/mira-0.3.66.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.67/mira-0.3.67.apk",
   "size": 204726739,
-  "sha256": "f342b500f8b5ea856cc0fd4cb274ee612fb11b8c5e9c730b88a352b0221ce709",
-  "releaseNotes": "Mira 0.3.66：触控可达性第一批。共享 W3TextButton 的垂直 padding 由 6dp 提高到 12dp，100% 字号下行高 20dp + 24dp = 44dp 命中区，覆盖发送/取消/重试/删除/设置等大量调用；200% 字号下自然增至约 60dp。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:19:30Z",
-  "versionName": "0.3.66",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.66/mira-0.3.66.apk",
+  "sha256": "c6983dd33d09148987ccb5eae0359bc2ef5008069613cd0a8df38398cc4f04cb",
+  "releaseNotes": "Mira 0.3.67：MiraSwitch 触控区从 44×26dp 扩为 44×44dp（视觉轨道保持 44×26dp），保留 Role.Switch/checked 语义；全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:25:09Z",
+  "versionName": "0.3.67",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.67/mira-0.3.67.apk",
   "sizeBytes": 204726739
 }
