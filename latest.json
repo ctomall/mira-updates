@@ -1,13 +1,13 @@
 {
-  "version": "0.3.75",
-  "versionCode": 79,
+  "version": "0.3.76",
+  "versionCode": 80,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.75/mira-0.3.75.apk",
-  "size": 204726739,
-  "sha256": "3396900bede248ff0a947105bd2fffb8c4bdb70a069517e69f745e4b3732f2a1",
-  "releaseNotes": "Mira 0.3.75：消息输入框在所有字号下支持多行草稿，最多 4 行随内容长高至 4 行后内部滚动；输入栏仍 fillMaxWidth 自然定高（沿用 0.3.74 热修），发送/麦克风保持可达。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:09:57Z",
-  "versionName": "0.3.75",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.75/mira-0.3.75.apk",
-  "sizeBytes": 204726739
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.76/mira-0.3.76.apk",
+  "size": 204727339,
+  "sha256": "cb9137ef10974ea7c123da997cb5d223c061ac4ed7bb1e8f475e93fc8ee84a10",
+  "releaseNotes": "Mira 0.3.76：AI 历史删除二次确认。点击垃圾桶不再立即永久删除对话，而是先弹出破坏性确认对话框（删除/取消），三语确认文案；仍沿用已有历史删除逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:21:15Z",
+  "versionName": "0.3.76",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.76/mira-0.3.76.apk",
+  "sizeBytes": 204727339
 }
