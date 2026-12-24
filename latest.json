@@ -1,13 +1,13 @@
 {
-  "version": "0.3.68",
-  "versionCode": 72,
+  "version": "0.3.69",
+  "versionCode": 73,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.68/mira-0.3.68.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.69/mira-0.3.69.apk",
   "size": 204726739,
-  "sha256": "98cde7d3cf675a532d7741f75ee44e45b298ed986a944427b7e190c9fbb29f7b",
-  "releaseNotes": "Mira 0.3.68：共享 W3TextButton 允许最多 2 行，200% 字号/长译文按钮不再单行硬截断；沿用上版 44dp 最小触控高度。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:31:03Z",
-  "versionName": "0.3.68",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.68/mira-0.3.68.apk",
+  "sha256": "dac9c28b12d0bb6dfa06fb98829108b59b5ddfe7d565e948f768f83aa8eb618d",
+  "releaseNotes": "Mira 0.3.69：精简聊天顶栏。移除按国家码猜测的对方时间/时区展示与重复的 More 按钮（身份胶囊仍可进入会话信息，减少一个误导入口）；标题区域获得更多空间。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:36:35Z",
+  "versionName": "0.3.69",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.69/mira-0.3.69.apk",
   "sizeBytes": 204726739
 }
