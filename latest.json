@@ -1,13 +1,13 @@
 {
-  "version": "0.3.77",
-  "versionCode": 81,
+  "version": "0.3.78",
+  "versionCode": 82,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.77/mira-0.3.77.apk",
-  "size": 204727339,
-  "sha256": "fe82cda17009958302b4251a999ff82acfaf47cd792215fdafb3b5cd306d1633",
-  "releaseNotes": "Mira 0.3.77：应用锁设置的失败横幅不再提供空操作的 Retry。runOp 的 retry 改为可空（默认 null），13 处传入空 lambda 的操作移除，失败时只显示真实错误；实际可重试操作仍保留回调。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:26:49Z",
-  "versionName": "0.3.77",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.77/mira-0.3.77.apk",
-  "sizeBytes": 204727339
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.78/mira-0.3.78.apk",
+  "size": 204727763,
+  "sha256": "c346197beef96d89696ff68a17c0f82e605e35ae589101f924eb3bfe3446cd6e",
+  "releaseNotes": "Mira 0.3.78：媒体保险箱删除反馈修正。deleteEntry/deleteFolder 成功后改为显示新增三语 b1_vault_deleted（已删除）而不是 b1_saved（已保存）；清空保险箱仍显示 Vault cleared。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:32:10Z",
+  "versionName": "0.3.78",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.78/mira-0.3.78.apk",
+  "sizeBytes": 204727763
 }
