@@ -1,13 +1,13 @@
 {
-  "version": "0.3.79",
-  "versionCode": 83,
+  "version": "0.3.80",
+  "versionCode": 84,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.79/mira-0.3.79.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.80/mira-0.3.80.apk",
   "size": 204727763,
-  "sha256": "6341f23b7e2403b98c1bb7ea3e7588729d5ba7670d1b734b50f87c8b6bb915dd",
-  "releaseNotes": "Mira 0.3.79：媒体保险箱删除失败时关闭确认弹窗（deleteEntry/deleteFolder/清空），让已写入背景页的真实错误提示立即可见，而不是被弹窗遮住；不再需要先猜为什么没反应。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:37:29Z",
-  "versionName": "0.3.79",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.79/mira-0.3.79.apk",
+  "sha256": "547724ca6fd05a1b9fcbb4d5ac2a637a140cd1d0c78af9eb31849001c865cebe",
+  "releaseNotes": "Mira 0.3.80：Profile 草稿保护。nameDirty/aboutDirty 标记编辑中字段；ownProfile flow 更新时只同步未编辑字段，保存名字不再覆盖关于草稿（反之亦然）。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:43:08Z",
+  "versionName": "0.3.80",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.80/mira-0.3.80.apk",
   "sizeBytes": 204727763
 }
