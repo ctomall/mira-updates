@@ -1,13 +1,13 @@
 {
-  "version": "0.3.73",
-  "versionCode": 77,
+  "version": "0.3.74",
+  "versionCode": 78,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.73/mira-0.3.73.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.74/mira-0.3.74.apk",
   "size": 204726739,
-  "sha256": "02cdc45178b05e050a56d9a57192b65d66287f454db410ecc9c15356dca79092",
-  "releaseNotes": "Mira 0.3.73：消息操作 Sheet 的标签允许最多 2 行（行高 min 48dp 自然增长），200% 字号/长译文操作名称不再被单行硬裁切；配合前两版可滚动 Sheet。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:58:10Z",
-  "versionName": "0.3.73",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.73/mira-0.3.73.apk",
+  "sha256": "b9b0a201e4e5069077b65107b2471ccbb92f0fe29eb49556fa8ff0e0fa9fceca",
+  "releaseNotes": "Mira 0.3.74 紧急修复：0.3.64 的大字号适配在 100% 字号下把聊天顶栏与输入栏的 Row 换成 fillMaxSize，heightIn 失去固定高度约束后撑满可用高度，出现巨大半透明白色玻璃卡片。本版把两条 Row 改为 fillMaxWidth：ChatTopBar 恢复 44dp 高（用 2dp 垂直内边距居中文字），MessageInputBar 由内部 44dp 图标自然定高；200% 字号仍可增长。已用 0.3.74 JVM 基线复核 390×844 f100 恢复正常气泡列表。全量 179 套件/1138 单测通过，签名构建成功。请升级后重新打开聊天。",
+  "publishedAt": "2026-12-24T01:04:31Z",
+  "versionName": "0.3.74",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.74/mira-0.3.74.apk",
   "sizeBytes": 204726739
 }
