@@ -1,13 +1,13 @@
 {
-  "version": "0.3.91",
-  "versionCode": 95,
+  "version": "0.3.92",
+  "versionCode": 96,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.91/mira-0.3.91.apk",
-  "size": 204727759,
-  "sha256": "d48a4ae6b37cd2a7255b6b6fa060a4190238305ccc89867f818acef01a77a888",
-  "releaseNotes": "Mira 0.3.91：Dark systemOrange 从 FF9F0A 调为 B25000，与 Light 共用对比安全橙（白底约 5.2:1）；未改变其它语义色。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:49:04Z",
-  "versionName": "0.3.91",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.91/mira-0.3.91.apk",
-  "sizeBytes": 204727759
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.92/mira-0.3.92.apk",
+  "size": 204727763,
+  "sha256": "b7558160a4eb3087298d28f34ba0021455fb731a1bd8cd397fafb1697ec83560",
+  "releaseNotes": "Mira 0.3.92：AI 思考状态无障碍增强。AiAssistantThinkingRow 的思考提示 Row 加 semantics { liveRegion = LiveRegionMode.Polite }，屏幕阅读器会在状态出现时播报“AI 正在思考”而不是静默等待。全量 179 套件/1138 单测通过，签名构建成功。未真机 TalkBack 验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:54:56Z",
+  "versionName": "0.3.92",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.92/mira-0.3.92.apk",
+  "sizeBytes": 204727763
 }
