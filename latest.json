@@ -1,13 +1,13 @@
 {
-  "version": "0.3.83",
-  "versionCode": 87,
+  "version": "0.3.84",
+  "versionCode": 88,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.83/mira-0.3.83.apk",
-  "size": 204727763,
-  "sha256": "1963081625603a505eab217b69bab5caad0c1c0cb933d2b541a194dc3ec99ebe",
-  "releaseNotes": "Mira 0.3.83：减少动效开启时，MiraBottomSheet 拖拽取消或未达关闭阈值的回弹改为 snapTo(0f)，不再播放 sheetSpring；正常模式保留回弹。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:59:09Z",
-  "versionName": "0.3.83",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.83/mira-0.3.83.apk",
-  "sizeBytes": 204727763
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.84/mira-0.3.84.apk",
+  "size": 204727759,
+  "sha256": "24bba2efd9178e173016bdc50832cb5154f3416e91c5a255c668509ccf2bb25e",
+  "releaseNotes": "Mira 0.3.84：MiraContentTransition 快速切页不再闪跳。再次切换时先记录当前正在淡入层的 alpha，exitProgress 从该 alpha 开始淡出而非 snapTo(1f)，新页仍从 0 淡入；最多两层。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:04:31Z",
+  "versionName": "0.3.84",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.84/mira-0.3.84.apk",
+  "sizeBytes": 204727759
 }
