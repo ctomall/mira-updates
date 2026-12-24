@@ -1,13 +1,13 @@
 {
-  "version": "0.3.65",
-  "versionCode": 69,
+  "version": "0.3.66",
+  "versionCode": 70,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.65/mira-0.3.65.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.66/mira-0.3.66.apk",
   "size": 204726739,
-  "sha256": "e5bb5da550b2df3de3f7b04b8b77de95b537ce13fc1d30c1add531af358f066c",
-  "releaseNotes": "Mira 0.3.65：大字号/窄屏适配第二批。CallScreen 控制行在 fontScale≥1.5 时可横向滚动并改用固定间隔，不再挤掉挂断/其他控制；Pairing code 可由单行硬裁切改为最多 2 行（含等待提示），W8MediaCleanup 确认框加 verticalScroll 避免长确认不可达。全量 179 套件/1138 单测通过，签名构建成功；未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:14:20Z",
-  "versionName": "0.3.65",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.65/mira-0.3.65.apk",
+  "sha256": "f342b500f8b5ea856cc0fd4cb274ee612fb11b8c5e9c730b88a352b0221ce709",
+  "releaseNotes": "Mira 0.3.66：触控可达性第一批。共享 W3TextButton 的垂直 padding 由 6dp 提高到 12dp，100% 字号下行高 20dp + 24dp = 44dp 命中区，覆盖发送/取消/重试/删除/设置等大量调用；200% 字号下自然增至约 60dp。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:19:30Z",
+  "versionName": "0.3.66",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.66/mira-0.3.66.apk",
   "sizeBytes": 204726739
 }
