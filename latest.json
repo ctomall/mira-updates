@@ -1,13 +1,13 @@
 {
-  "version": "0.3.76",
-  "versionCode": 80,
+  "version": "0.3.77",
+  "versionCode": 81,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.76/mira-0.3.76.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.77/mira-0.3.77.apk",
   "size": 204727339,
-  "sha256": "cb9137ef10974ea7c123da997cb5d223c061ac4ed7bb1e8f475e93fc8ee84a10",
-  "releaseNotes": "Mira 0.3.76：AI 历史删除二次确认。点击垃圾桶不再立即永久删除对话，而是先弹出破坏性确认对话框（删除/取消），三语确认文案；仍沿用已有历史删除逻辑。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T01:21:15Z",
-  "versionName": "0.3.76",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.76/mira-0.3.76.apk",
+  "sha256": "fe82cda17009958302b4251a999ff82acfaf47cd792215fdafb3b5cd306d1633",
+  "releaseNotes": "Mira 0.3.77：应用锁设置的失败横幅不再提供空操作的 Retry。runOp 的 retry 改为可空（默认 null），13 处传入空 lambda 的操作移除，失败时只显示真实错误；实际可重试操作仍保留回调。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:26:49Z",
+  "versionName": "0.3.77",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.77/mira-0.3.77.apk",
   "sizeBytes": 204727339
 }
