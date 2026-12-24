@@ -1,13 +1,13 @@
 {
-  "version": "0.3.86",
-  "versionCode": 90,
+  "version": "0.3.87",
+  "versionCode": 91,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.86/mira-0.3.86.apk",
-  "size": 204727763,
-  "sha256": "0edd9dc7eb4873f4a806292ea5ef04ae483fad0a3c31dd90b3327951914f8f6c",
-  "releaseNotes": "Mira 0.3.86：AI 助手自动滚动尊重减少动效。消息数/忙碌变化时，reduce-motion 开启用 scrollToItem(target)，正常模式保留 animateScrollToItem。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:19:03Z",
-  "versionName": "0.3.86",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.86/mira-0.3.86.apk",
-  "sizeBytes": 204727763
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.87/mira-0.3.87.apk",
+  "size": 204727759,
+  "sha256": "565131eef405cf28144ab5723fce50a18977f8e1b4f1a42b2023fc3411dcb40c",
+  "releaseNotes": "Mira 0.3.87：MiraSwitch 新增切换触觉反馈（HapticFeedbackType ToggleOn/ToggleOff，跟随系统触觉设置）；仅切换触觉，不新增滚动/装饰震动。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:24:34Z",
+  "versionName": "0.3.87",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.87/mira-0.3.87.apk",
+  "sizeBytes": 204727759
 }
