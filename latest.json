@@ -1,13 +1,13 @@
 {
-  "version": "0.3.70",
-  "versionCode": 74,
+  "version": "0.3.71",
+  "versionCode": 75,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.70/mira-0.3.70.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.71/mira-0.3.71.apk",
   "size": 204726739,
-  "sha256": "84541c312255eacb436b1e33e3b4101dc93fc5917fb197cb4a68f0503320e211",
-  "releaseNotes": "Mira 0.3.70：聊天输入区在草稿为空时不再显示翻译按钮（Globe），文字区获得更多宽度；有草稿时仍可用草稿翻译。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T00:42:14Z",
-  "versionName": "0.3.70",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.70/mira-0.3.70.apk",
+  "sha256": "59950e14cb33ef39233f85d23a08ccda3b814a5285170270067e9153a4ac61d3",
+  "releaseNotes": "Mira 0.3.71：消息长按操作 Sheet 的内容改为 verticalScroll，640dp/200% 字号下少见的操作可滚到；底部取消/删除不再被截断。属于 sheet-actions 第一批，附件面板/Sheet 手势仍待做。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T00:47:36Z",
+  "versionName": "0.3.71",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.71/mira-0.3.71.apk",
   "sizeBytes": 204726739
 }
