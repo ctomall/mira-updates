@@ -1,13 +1,13 @@
 {
-  "version": "0.3.85",
-  "versionCode": 89,
+  "version": "0.3.86",
+  "versionCode": 90,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.85/mira-0.3.85.apk",
-  "size": 204727759,
-  "sha256": "ebd5dc0312ec17bda967f018ed5c9ce607086153ea762d629980d1593428067a",
-  "releaseNotes": "Mira 0.3.85：reduce-motion 下的聊天自动滚动。未读定位、跳转引用消息、发送后回底三处 animateScrollToItem 在 reduce 开启时改为即时 scrollToItem，其余情况保留动画。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:11:19Z",
-  "versionName": "0.3.85",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.85/mira-0.3.85.apk",
-  "sizeBytes": 204727759
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.86/mira-0.3.86.apk",
+  "size": 204727763,
+  "sha256": "0edd9dc7eb4873f4a806292ea5ef04ae483fad0a3c31dd90b3327951914f8f6c",
+  "releaseNotes": "Mira 0.3.86：AI 助手自动滚动尊重减少动效。消息数/忙碌变化时，reduce-motion 开启用 scrollToItem(target)，正常模式保留 animateScrollToItem。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:19:03Z",
+  "versionName": "0.3.86",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.86/mira-0.3.86.apk",
+  "sizeBytes": 204727763
 }
