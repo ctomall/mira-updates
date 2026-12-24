@@ -1,13 +1,13 @@
 {
-  "version": "0.3.90",
-  "versionCode": 94,
+  "version": "0.3.91",
+  "versionCode": 95,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.90/mira-0.3.90.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.91/mira-0.3.91.apk",
   "size": 204727759,
-  "sha256": "5d2a1b1e53aba6f8802257d2656e9499311546f3ca8df71c8f5a820f24a1080d",
-  "releaseNotes": "Mira 0.3.90：Light systemOrange 从 FF9500 调为 B25000（白底 5.2:1）。尝试同时加深 accentGreen 时既有 MiraColorSystemTest.brandInkMeetsAaOnGreenBrandFills 失败（onBrand 已按亮绿配好），已撤回 accentGreen 改动，只保留 orange。全量 179 套件/1138 单测通过，签名构建成功。其它 accent 预设、深色橙、气泡 token 仍待做。未真机验证，仍 PARTIAL。",
-  "publishedAt": "2026-12-24T02:43:34Z",
-  "versionName": "0.3.90",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.90/mira-0.3.90.apk",
+  "sha256": "d48a4ae6b37cd2a7255b6b6fa060a4190238305ccc89867f818acef01a77a888",
+  "releaseNotes": "Mira 0.3.91：Dark systemOrange 从 FF9F0A 调为 B25000，与 Light 共用对比安全橙（白底约 5.2:1）；未改变其它语义色。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T02:49:04Z",
+  "versionName": "0.3.91",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.91/mira-0.3.91.apk",
   "sizeBytes": 204727759
 }
