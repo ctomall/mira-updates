@@ -1,13 +1,13 @@
 {
-  "version": "0.3.74",
-  "versionCode": 78,
+  "version": "0.3.75",
+  "versionCode": 79,
   "packageName": "app.mira.chat",
-  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.74/mira-0.3.74.apk",
+  "downloadUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.75/mira-0.3.75.apk",
   "size": 204726739,
-  "sha256": "b9b0a201e4e5069077b65107b2471ccbb92f0fe29eb49556fa8ff0e0fa9fceca",
-  "releaseNotes": "Mira 0.3.74 紧急修复：0.3.64 的大字号适配在 100% 字号下把聊天顶栏与输入栏的 Row 换成 fillMaxSize，heightIn 失去固定高度约束后撑满可用高度，出现巨大半透明白色玻璃卡片。本版把两条 Row 改为 fillMaxWidth：ChatTopBar 恢复 44dp 高（用 2dp 垂直内边距居中文字），MessageInputBar 由内部 44dp 图标自然定高；200% 字号仍可增长。已用 0.3.74 JVM 基线复核 390×844 f100 恢复正常气泡列表。全量 179 套件/1138 单测通过，签名构建成功。请升级后重新打开聊天。",
-  "publishedAt": "2026-12-24T01:04:31Z",
-  "versionName": "0.3.74",
-  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.74/mira-0.3.74.apk",
+  "sha256": "3396900bede248ff0a947105bd2fffb8c4bdb70a069517e69f745e4b3732f2a1",
+  "releaseNotes": "Mira 0.3.75：消息输入框在所有字号下支持多行草稿，最多 4 行随内容长高至 4 行后内部滚动；输入栏仍 fillMaxWidth 自然定高（沿用 0.3.74 热修），发送/麦克风保持可达。全量 179 套件/1138 单测通过，签名构建成功。未真机验证，仍 PARTIAL。",
+  "publishedAt": "2026-12-24T01:09:57Z",
+  "versionName": "0.3.75",
+  "apkUrl": "https://github.com/ctomall/mira-updates/releases/download/v0.3.75/mira-0.3.75.apk",
   "sizeBytes": 204726739
 }
